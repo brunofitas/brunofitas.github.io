@@ -191,7 +191,7 @@
 "primaryLanguage": {
 "name": "Go"
 },
-"pushedAt": "2026-12-17T04:07:46Z",
+"pushedAt": "2026-12-24T04:10:49Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -315,7 +315,7 @@
 "primaryLanguage": {
 "name": "Go"
 },
-"pushedAt": "2026-12-03T14:02:48Z",
+"pushedAt": "2026-12-23T18:25:26Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -364,7 +364,7 @@
 },
 "1password/1password-claude-plugin": {
 "description": "1Password Developer Environments as a Claude desktop extension (MCPB) for macOS",
-"forkCount": 8,
+"forkCount": 10,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -410,7 +410,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "21st-dev/claude-code-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/96c25e589702544b3bc5fb89f8411cbc2b1e924eb84e4cc69a5c2e9c870e5acf/21st-dev/claude-code-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ad06a34339a03363e394f5e6f2fd1e0630272c20e2ff9631647eb545731319f8/21st-dev/claude-code-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/199367026?s=160&v=4"
 },
@@ -450,17 +450,17 @@
 }
 ]
 },
-"stargazerCount": 42
+"stargazerCount": 43
 },
 "21st-dev/magic-mcp": {
 "description": "The 21st MCP server for your editor, formerly Magic MCP. Find real UI with its code, show options, check the UI your agent wrote: the 21st MCP server and four skills",
-"forkCount": 627,
+"forkCount": 630,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "ISC"
 },
 "nameWithOwner": "21st-dev/magic-mcp",
-"openGraphImageUrl": "https://opengraph.githubassets.com/0a99c5bf950e98631135f9b37e033f6e0174c9f53d011779b9a132dbdd153cbd/21st-dev/magic-mcp",
+"openGraphImageUrl": "https://opengraph.githubassets.com/4a874068de6da689c14e9d96222b03765d50dbb2b4fc50a30ef87f946dfcce8e/21st-dev/magic-mcp",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/199367026?s=160&v=4"
 },
@@ -512,7 +512,7 @@
 }
 ]
 },
-"stargazerCount": 7211
+"stargazerCount": 7225
 },
 "23shim/bidskim-mcp": {
 "description": "BidSkim MCP server - search live UK government tenders, contract renewals with incumbent suppliers, and buyer/supplier profiles from AI assistants (remote MCP at mcp.bidskim.com)",
@@ -595,7 +595,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T11:21:59Z",
+"pushedAt": "2026-12-24T03:55:17Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -744,7 +744,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-11-23T02:20:57Z",
+"pushedAt": "2026-12-24T06:06:21Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -878,20 +878,20 @@
 },
 "ChromeDevTools/chrome-devtools-mcp": {
 "description": "Chrome DevTools for coding agents",
-"forkCount": 4577,
+"forkCount": 4575,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "BSD-3-Clause"
 },
 "nameWithOwner": "ChromeDevTools/chrome-devtools-mcp",
-"openGraphImageUrl": "https://opengraph.githubassets.com/a3a3f95343e3f7cc1c75ddc9e862619c65e9436d419c0d178fa40f6b55a5c71c/ChromeDevTools/chrome-devtools-mcp",
+"openGraphImageUrl": "https://opengraph.githubassets.com/eb0f43eaf5e5c697517dfa53ffe39165d1905a7328f9e8b88679926b71eb8f25/ChromeDevTools/chrome-devtools-mcp",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/11260967?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T11:10:25Z",
+"pushedAt": "2026-12-24T10:13:33Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -936,15 +936,15 @@
 }
 ]
 },
-"stargazerCount": 64136
+"stargazerCount": 64466
 },
 "ComposioHQ/awesome-claude-skills": {
 "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
-"forkCount": 10516,
+"forkCount": 10523,
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "ComposioHQ/awesome-claude-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/46d07117d1efe96d42058cbc403f32989ded2b08f721811516620728fa7ced04/ComposioHQ/awesome-claude-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/8e91ee1c5f07f7714890c84939a797577b684328d5735b8112f8c5da907708c1/ComposioHQ/awesome-claude-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/128464815?s=160&v=4"
 },
@@ -996,7 +996,7 @@
 }
 ]
 },
-"stargazerCount": 82119
+"stargazerCount": 82165
 },
 "Digital-Process-Tools/claude-remember": {
 "description": "Persistent memory for Claude Code \u2014 identity, context, and continuity across sessions",
@@ -1013,7 +1013,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T10:12:03Z",
+"pushedAt": "2026-12-24T10:28:25Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -1062,20 +1062,20 @@
 },
 "EveryInc/compound-engineering-plugin": {
 "description": "Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more",
-"forkCount": 2033,
+"forkCount": 2023,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "EveryInc/compound-engineering-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/503f8848adad49a41bf89c716d21a21e7df98f6f4766fbcc03d4b55580da36ad/EveryInc/compound-engineering-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c1237495de70d985b4863df0e5af3eba3e4d571e321dfc8cd6f0a77b857a6fec/EveryInc/compound-engineering-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76073155?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T11:53:51Z",
+"pushedAt": "2026-12-24T11:24:24Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -1090,17 +1090,17 @@
 }
 ]
 },
-"stargazerCount": 26542
+"stargazerCount": 26549
 },
 "K-Dense-AI/scientific-agent-skills": {
 "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
-"forkCount": 5356,
+"forkCount": 5363,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "K-Dense-AI/scientific-agent-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/1223353ab72b9937ef8f8376cffc68703861142318aac57c2c1b052bb056f6e5/K-Dense-AI/scientific-agent-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ab61c13a4371d788dd7ffc8719da5c618e1db3941037c7696f687e5d97e363ec/K-Dense-AI/scientific-agent-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/238572432?s=160&v=4"
 },
@@ -1152,7 +1152,7 @@
 }
 ]
 },
-"stargazerCount": 61481
+"stargazerCount": 61611
 },
 "PostHog/ai-plugin": {
 "description": "Official PostHog plugin for Claude Code, Cursor, Gemini, Codex and other AI coding tools",
@@ -1169,7 +1169,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T03:18:25Z",
+"pushedAt": "2026-12-23T21:13:32Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -1204,7 +1204,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "VoltAgent/awesome-claude-code-subagents",
-"openGraphImageUrl": "https://opengraph.githubassets.com/11f734e0baffb21ca9a7c8765e3cd5e393a2b3c0f72a34e3517fe8646e6201df/VoltAgent/awesome-claude-code-subagents",
+"openGraphImageUrl": "https://opengraph.githubassets.com/b070c6775bc0e509bec4238ee91f8d78fb22a04b821b98f34f95ab4dcb07986b/VoltAgent/awesome-claude-code-subagents",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/201282378?s=160&v=4"
 },
@@ -1256,7 +1256,7 @@
 }
 ]
 },
-"stargazerCount": 27479
+"stargazerCount": 27493
 },
 "a-abdellatif98/db-migration-guard": {
 "description": null,
@@ -1861,7 +1861,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "abhisekjha/pith",
-"openGraphImageUrl": "https://opengraph.githubassets.com/2c1639528070b91b4019f36174957832b2ce059d9e5ca5dabb89c915fd4c1935/abhisekjha/pith",
+"openGraphImageUrl": "https://opengraph.githubassets.com/94e19b0c3d62257df6cd3cb34f563c1ac0501f12648d58a24100626449d17ee7/abhisekjha/pith",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/58218626?s=160&v=4"
 },
@@ -1898,7 +1898,7 @@
 }
 ]
 },
-"stargazerCount": 98
+"stargazerCount": 99
 },
 "abhisrajput/greenfield-delivery": {
 "description": "Spec-driven greenfield delivery methodology as a Claude Code plugin: engagement gates, client sign-off artifacts, and tracker integration.",
@@ -2554,7 +2554,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "activeloopai/hivemind",
-"openGraphImageUrl": "https://opengraph.githubassets.com/70e38ac8b08beec8f3480fa582a0b2786b24e26f12b8bc945a1b68da09b88846/activeloopai/hivemind",
+"openGraphImageUrl": "https://opengraph.githubassets.com/fe3001323eb82033651ddf9a96e3f2e071a070362f50bc616ae9c10d4bacc3e4/activeloopai/hivemind",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/34816118?s=160&v=4"
 },
@@ -2606,7 +2606,7 @@
 }
 ]
 },
-"stargazerCount": 1681
+"stargazerCount": 1683
 },
 "acuris-gmbh/acuris-agent-context": {
 "description": "Acuris Address Validation & Geocoding agent context \u2014 Claude Code plugin, Cursor rules/docs, and open Agent Skill (agentskills.io) packaged from one source of truth.",
@@ -2798,7 +2798,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T11:38:52Z",
+"pushedAt": "2026-12-24T10:10:33Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -3400,7 +3400,7 @@
 }
 ]
 },
-"stargazerCount": 359
+"stargazerCount": 360
 },
 "adkit/ads-mcp": {
 "description": "Ads MCP - manage Google, Meta, TikTok, LinkedIn, Microsoft, Reddit & X Ads campaigns from Claude, ChatGPT, Cursor & any MCP client.",
@@ -3570,14 +3570,14 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "adobe/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/3b7e3b2f5bcc243bce339f2975df43b6b41a67de35132b19cbd2b3c677724bee/adobe/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/010a2aa568ebc902c4ff14b1057b62b2135dc25857404d187f375b2eff76c822/adobe/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/476009?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T06:34:20Z",
+"pushedAt": "2026-12-24T11:12:43Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -3851,20 +3851,20 @@
 },
 "affaan-m/everything-claude-code": {
 "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-"forkCount": 47741,
+"forkCount": 47791,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "affaan-m/ECC",
-"openGraphImageUrl": "https://opengraph.githubassets.com/07accd7739c75445cbbc8c93d23856281966d0fa081a0071a303c48f755b3b0c/affaan-m/ECC",
+"openGraphImageUrl": "https://opengraph.githubassets.com/346bd97250ca56f175235620318c17d44b63c40b3410fe37c25f67595fb10d0f/affaan-m/ECC",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/124439313?s=160&u=9a9e442dbb6a4a4b9ce24c7548bf9071fef54651&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T11:57:01Z",
+"pushedAt": "2026-12-23T12:51:01Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -3909,7 +3909,7 @@
 }
 ]
 },
-"stargazerCount": 327183
+"stargazerCount": 327674
 },
 "afsalali1238/incubator": {
 "description": "Idea in, company out. A Claude skill that becomes a domain-expert CEO for your new project: it interviews you, researches the market autonomously, ships a findings report, then hires a sequenced team of specialist AI agents. Installable as a Claude Code plugin.",
@@ -4109,7 +4109,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T17:40:02Z",
+"pushedAt": "2026-12-24T03:56:32Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -4169,7 +4169,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/254560432?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-22T17:57:42Z",
+"pushedAt": "2026-12-23T17:28:53Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -5112,7 +5112,7 @@
 },
 "aimsise/simple-workflow": {
 "description": "The Claude Code plugin for an end-to-end AI development workflow \u2014 ticket management, multi-agent code review, security audit, and automated PR creation \u2014 built on a Harness for long-running AI agents with strict context management and cross-session learning.",
-"forkCount": 0,
+"forkCount": 1,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -5125,7 +5125,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-23T00:51:25Z",
+"pushedAt": "2026-12-23T20:16:08Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -6606,7 +6606,7 @@
 }
 ]
 },
-"stargazerCount": 3360
+"stargazerCount": 3377
 },
 "alexlexer/solidity-lsp": {
 "description": "Solidity language server plugin for Claude Code \u2014 go-to-definition, hover, diagnostics, and autocomplete for .sol files",
@@ -7077,7 +7077,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-16T17:59:32Z",
+"pushedAt": "2026-12-24T04:18:33Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -7362,7 +7362,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/86828040?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T10:25:14Z",
+"pushedAt": "2026-12-23T13:35:42Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -7447,11 +7447,11 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T06:32:01Z",
+"pushedAt": "2026-12-24T06:32:42Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 542
+"stargazerCount": 543
 },
 "amekala/adspirer-mcp-plugin": {
 "description": "Adspirer MCP plugin for Claude Code - cross-platform ad management across Google Ads, Meta Ads, TikTok Ads, and LinkedIn Ads",
@@ -7678,14 +7678,45 @@
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "AmrSaied/smartlinks-claude-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/1fdb3811f01def611517408e380718c67648fd566c8dbb055a6b1e666ebdd900/AmrSaied/smartlinks-claude-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/3faef0c03092a984a07755aa31a7b69d11604a03227daa63145d123a3be78b4b/AmrSaied/smartlinks-claude-plugin",
 "owner": {
-"avatarUrl": "https://avatars.githubusercontent.com/u/17085757?s=160&u=9825ba85d5a5c4a14979c748691217a9322afe74&v=4"
+"avatarUrl": "https://avatars.githubusercontent.com/u/17085757?s=160&u=24acf817a77dcc551d5ea7eb5fc7af96c44856ee&v=4"
 },
 "primaryLanguage": null,
 "pushedAt": "2026-09-29T18:03:10Z",
 "repositoryTopics": {
-"nodes": []
+"nodes": [
+{
+"topic": {
+"name": "app-growth"
+}
+},
+{
+"topic": {
+"name": "aso"
+}
+},
+{
+"topic": {
+"name": "claude"
+}
+},
+{
+"topic": {
+"name": "claude-code"
+}
+},
+{
+"topic": {
+"name": "claude-plugin"
+}
+},
+{
+"topic": {
+"name": "mcp"
+}
+}
+]
 },
 "stargazerCount": 0
 },
@@ -8690,7 +8721,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/28667903?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-18T23:48:10Z",
+"pushedAt": "2026-12-24T02:14:52Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -8752,7 +8783,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T11:45:36Z",
+"pushedAt": "2026-12-24T01:46:10Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -8821,32 +8852,32 @@
 },
 "anthropics/claude-code": {
 "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
-"forkCount": 24853,
+"forkCount": 24844,
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "anthropics/claude-code",
-"openGraphImageUrl": "https://opengraph.githubassets.com/21426442a4d4449b60631a17a1c76ef492040c7ac20bfc8fa44fe815f6aa4560/anthropics/claude-code",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c2856f9222b4d7b75bf6649f9c0d64c9332403cf2373dfe1489baab1cfd3dee7/anthropics/claude-code",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T07:15:57Z",
+"pushedAt": "2026-12-24T03:55:01Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 160198
+"stargazerCount": 160290
 },
 "anthropics/claude-for-financial-advisors": {
 "description": "Claude for Financial Advisors: a Claude Cowork plugin with ready-to-run workflows for financial advisors, drawing on third-party connectors.",
-"forkCount": 80,
+"forkCount": 81,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "anthropics/claude-for-financial-advisors",
-"openGraphImageUrl": "https://opengraph.githubassets.com/968ac8c05f40f39d88046b08b7518d6c822c0db688b88f963e09ff9c1ea92dad/anthropics/claude-for-financial-advisors",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c3f044e91789ef63b9fa108005782b9e359f608297e679d7b05f8d8b0ac849f7/anthropics/claude-for-financial-advisors",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?s=160&v=4"
 },
@@ -8857,38 +8888,38 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 224
+"stargazerCount": 225
 },
 "anthropics/claude-for-legal": {
 "description": "A suite of plugins for legal workflows",
-"forkCount": 2031,
+"forkCount": 2033,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "anthropics/claude-for-legal",
-"openGraphImageUrl": "https://opengraph.githubassets.com/e376941c720100a259c68a2ddca5d9c1cfab9e01aac1fe25d73e30f2d8c58dce/anthropics/claude-for-legal",
+"openGraphImageUrl": "https://opengraph.githubassets.com/46c76d5d648daaed335d2e4d7c9028baaded39c7a773d92d35ae4c8fa1db7aa8/anthropics/claude-for-legal",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-16T17:05:42Z",
+"pushedAt": "2026-12-23T18:22:33Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 10304
+"stargazerCount": 10315
 },
 "anthropics/claude-plugins-official": {
 "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
-"forkCount": 5413,
+"forkCount": 5420,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "anthropics/claude-plugins-official",
-"openGraphImageUrl": "https://opengraph.githubassets.com/1f28b1792a3068db72296513c03eeefbf85e1cea099adb12ab8964febeac0840/anthropics/claude-plugins-official",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c9eddc7cc18dfb502a99604bb555efbdd2f9c2ccc301ed92ca49d70ee1994c9b/anthropics/claude-plugins-official",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?s=160&v=4"
 },
@@ -8915,17 +8946,17 @@
 }
 ]
 },
-"stargazerCount": 50470
+"stargazerCount": 50531
 },
 "anthropics/financial-services": {
 "description": null,
-"forkCount": 5937,
+"forkCount": 5946,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "anthropics/financial-services",
-"openGraphImageUrl": "https://opengraph.githubassets.com/800b1c6cf6ac5d6c6ddab8da8ccc1a0b8201e1df750c8aecef9d480cb9eeb909/anthropics/financial-services",
+"openGraphImageUrl": "https://opengraph.githubassets.com/290a68b00ef52bc7e6eb431bfd1e4dbd61c7a3a8f6fc89b0bf723107b82ac4fd/anthropics/financial-services",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?s=160&v=4"
 },
@@ -8936,7 +8967,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 42184
+"stargazerCount": 42214
 },
 "anthropics/knowledge-work-plugins": {
 "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
@@ -8946,7 +8977,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "anthropics/knowledge-work-plugins",
-"openGraphImageUrl": "https://opengraph.githubassets.com/0ac581809f856f4f6b4e5649dd43898e851e545be3283cab976c28cc684d54e1/anthropics/knowledge-work-plugins",
+"openGraphImageUrl": "https://opengraph.githubassets.com/811bdaf0bd27a9913e89de771a78abbc172006f6def580649141ce9d3b68dea9/anthropics/knowledge-work-plugins",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?s=160&v=4"
 },
@@ -8957,15 +8988,15 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 38559
+"stargazerCount": 38579
 },
 "anthropics/life-sciences": {
 "description": "Repo for the Claude Code Marketplace to use with the Claude for Life Sciences Launch. This will continue to host the marketplace.json long-term, but not the actual MCP servers.",
-"forkCount": 134,
+"forkCount": 135,
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "anthropics/life-sciences",
-"openGraphImageUrl": "https://opengraph.githubassets.com/5fdabec2eb98b91734ff46dd4b4b3665202d3ff98eaa345689c257dbd5d947ec/anthropics/life-sciences",
+"openGraphImageUrl": "https://opengraph.githubassets.com/0b2b7b934ace362c10490cf9549f606b70a7e86c3ac46f273162720b80e8d354/anthropics/life-sciences",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?s=160&v=4"
 },
@@ -8976,15 +9007,15 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 699
+"stargazerCount": 700
 },
 "anthropics/skills": {
 "description": "Public repository for Agent Skills",
-"forkCount": 24645,
+"forkCount": 24677,
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "anthropics/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/14379b506c54b1d9d41895a83b7931db4c4a41930f28840aedba72fae8d50ad8/anthropics/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/6377004ac0b9c0225cb65caf2fcc645b14994044bdff02dd50cc35e5b1634636/anthropics/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/76263028?s=160&v=4"
 },
@@ -9001,7 +9032,7 @@
 }
 ]
 },
-"stargazerCount": 211129
+"stargazerCount": 211529
 },
 "antidote003/claude-seo-check": {
 "description": "SEO checker skill for Claude Code \u2014 pre-commit SEO audit: /seo-check reviews your git diff for regressions (noindex, robots.txt, canonicals, redirects, JSON-LD) and crawls the affected routes like Googlebot",
@@ -9451,7 +9482,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-20T14:44:26Z",
+"pushedAt": "2026-12-23T15:49:41Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -9481,7 +9512,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "apolloio/apollo-mcp-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/5022fd02c079dfce7107a0db19f6dc6583eac54a155ef2e13ff86581603d3436/apolloio/apollo-mcp-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/859100830a8dd106a39b11a7d5c5ea6e35e72c559a63de8d9901255b31b553c7/apolloio/apollo-mcp-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/19340971?s=160&v=4"
 },
@@ -9490,7 +9521,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 45
+"stargazerCount": 46
 },
 "apoorve8055/virtual-team": {
 "description": "Virtual senior engineering team for Claude Code \u2014 12 project-adaptive expert personas for code review and development guidance",
@@ -9562,7 +9593,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T08:44:06Z",
+"pushedAt": "2026-12-24T07:35:51Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -9751,13 +9782,13 @@
 },
 "appllama/appllama-skills": {
 "description": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
-"forkCount": 319,
+"forkCount": 320,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "Appllama/appllama-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/f6a598d527414ad0478837c4f170df916d9e8a07800919cb31c97252ffdeb4a5/Appllama/appllama-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/62680ffe3b1037d214aeafb8aaf7dad199cea395726f905ffabe8d0ccf64594d/Appllama/appllama-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/313732614?s=160&v=4"
 },
@@ -9807,7 +9838,7 @@
 }
 ]
 },
-"stargazerCount": 6416
+"stargazerCount": 6438
 },
 "appshapes/telder": {
 "description": "Telder: a TL;DR under every long Claude Code reply",
@@ -10547,7 +10578,7 @@
 },
 "ark0n/codeman": {
 "description": "Self-hosted mission control for AI coding agents: run Claude Code, Codex, OpenCode, Gemini, Copilot and 6 more in tmux, 24/7, from any device, with a native Mac app",
-"forkCount": 143,
+"forkCount": 144,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -10605,7 +10636,7 @@
 }
 ]
 },
-"stargazerCount": 872
+"stargazerCount": 871
 },
 "arkah-io/arkah-plugins": {
 "description": "Visualize and challenge your ideas. Arkah integrations for OpenAI, Codex and Claude.",
@@ -10647,7 +10678,7 @@
 },
 "arneesh/agent-protocols": {
 "description": "Structured engineering protocols that make AI coding agents work like senior engineers.",
-"forkCount": 6,
+"forkCount": 7,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -10864,7 +10895,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T04:47:59Z",
+"pushedAt": "2026-12-24T09:37:11Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -11212,7 +11243,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T04:29:16Z",
+"pushedAt": "2026-12-24T03:09:25Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -11303,7 +11334,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "asodevapp/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/043e3027ebbbfcef8d20865f9c283f76998c4c22f8cc43d1aaacb9dcfdf5d602/asodevapp/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/88ccfa8f96962081eb0973ef977c054dcb5c574666614920c522c6ae6060346d/asodevapp/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/281135590?s=160&v=4"
 },
@@ -11353,7 +11384,7 @@
 }
 ]
 },
-"stargazerCount": 6
+"stargazerCount": 7
 },
 "assistant-labs/claude-plugin": {
 "description": "An operator that runs your small business with Claude",
@@ -11706,7 +11737,7 @@
 "primaryLanguage": {
 "name": "Swift"
 },
-"pushedAt": "2026-12-22T13:56:13Z",
+"pushedAt": "2026-12-24T05:58:57Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -11751,7 +11782,7 @@
 }
 ]
 },
-"stargazerCount": 172
+"stargazerCount": 173
 },
 "atlanhq/agent-toolkit": {
 "description": "Atlan AI Agent Toolkit",
@@ -11828,7 +11859,7 @@
 },
 "atlassian/atlassian-mcp-server": {
 "description": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.",
-"forkCount": 170,
+"forkCount": 169,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -11903,7 +11934,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-21T02:05:29Z",
+"pushedAt": "2026-12-24T06:09:17Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -12168,7 +12199,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-11T02:05:11Z",
+"pushedAt": "2026-12-23T21:48:08Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -12331,7 +12362,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T10:00:44Z",
+"pushedAt": "2026-12-24T11:51:34Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -12409,7 +12440,7 @@
 "nameWithOwner": "augiefra/claude-mods",
 "openGraphImageUrl": "https://opengraph.githubassets.com/cd92eac67222d3f8d9936e75584f28d6d20e60deb055fbbd6a778e0da9bc0574/augiefra/claude-mods",
 "owner": {
-"avatarUrl": "https://avatars.githubusercontent.com/u/221498954?s=160&u=6b8f7e3f351fc33865997a79e0c0adc8b54387be&v=4"
+"avatarUrl": "https://avatars.githubusercontent.com/u/221498954?s=160&u=f2c01f4fbaee095d56091e89e8c3d6404011a444&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
@@ -12563,7 +12594,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T08:37:46Z",
+"pushedAt": "2026-12-24T08:51:30Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -12835,7 +12866,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T00:25:57Z",
+"pushedAt": "2026-12-23T15:07:48Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -13112,18 +13143,18 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "aws/agent-toolkit-for-aws",
-"openGraphImageUrl": "https://opengraph.githubassets.com/ac5fb87db86afaf98cac94378c3559e6b91197614dcbbe9070b7df5b17742b8a/aws/agent-toolkit-for-aws",
+"openGraphImageUrl": "https://opengraph.githubassets.com/5dc9ccfb6034126bf3793db3f0720cc9c4bc4c5f4b17ec59ac916e619ffdabeb/aws/agent-toolkit-for-aws",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/2232217?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T10:26:40Z",
+"pushedAt": "2026-12-24T11:28:33Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 3862
+"stargazerCount": 3864
 },
 "awslabs/agent-plugins": {
 "description": "Agent Plugins for AWS equip AI coding agents with the skills to help you architect, deploy, and operate on AWS.",
@@ -13175,7 +13206,7 @@
 }
 ]
 },
-"stargazerCount": 971
+"stargazerCount": 972
 },
 "awslabs/startups": {
 "description": "Official AWS Startups repository that hosts plugins, skills, tools and resources to support startup builders on AWS",
@@ -13499,7 +13530,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T12:09:59Z",
+"pushedAt": "2026-12-24T08:06:41Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -13567,7 +13598,7 @@
 },
 "azimov777/casefile": {
 "description": "One case file per task, shared by every session, agent and person that touches it. Self-hosted MCP server and live board. MIT.",
-"forkCount": 0,
+"forkCount": 1,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -13680,7 +13711,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T11:32:29Z",
+"pushedAt": "2026-12-24T10:23:31Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -14225,7 +14256,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T13:25:20Z",
+"pushedAt": "2026-12-24T10:21:19Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -14301,7 +14332,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-21T10:40:44Z",
+"pushedAt": "2026-12-23T15:02:00Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -14439,7 +14470,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/49494930?s=160&u=7b3f43d1582ffa0b7540bd3c6338723483ad1a54&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-17T15:42:51Z",
+"pushedAt": "2026-12-24T08:57:54Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -14542,7 +14573,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-11-25T13:36:44Z",
+"pushedAt": "2026-12-24T08:57:54Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -14761,7 +14792,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "beerandcodeteam/beer-and-code-harness",
-"openGraphImageUrl": "https://opengraph.githubassets.com/5ab8b5efe6bd529850fa0e89edc97ecfdd260dde9ddde4eb622616e60c12396a/beerandcodeteam/beer-and-code-harness",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ca7f4def611cbe7629636c3f769f4a904b536e117e0f5a52ae7fd5d831673329/beerandcodeteam/beer-and-code-harness",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/69223337?s=160&v=4"
 },
@@ -14772,7 +14803,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 70
+"stargazerCount": 71
 },
 "beforeword/beforeword": {
 "description": "No word becomes what it names. How did the words we were taught come to stand in for you, me and the whole world? Kirill Shebetov\u2019s 15 studies, four books, films, music and Text Mode. Read in English or Russian.",
@@ -15002,7 +15033,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "benskamps/career-compass-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/4e8de32740f3ab5c4f3f425bfbc228f5dd303e0f8fcc5470685bd6bdb87876cf/benskamps/career-compass-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/4ad60e63da5bdd1d2a9132121c0f219f3b4af7c2b495ab992bf5ac85fb6856e4/benskamps/career-compass-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/220536970?s=160&u=8b2a634d467cd4af50a3daa0e5f89744dff966d3&v=4"
 },
@@ -15011,7 +15042,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 2
+"stargazerCount": 3
 },
 "bentz50/the-expected-value-claude-plugin": {
 "description": "Claude plugin for The Expected Value pricing and permission-scoped Manafolio connector",
@@ -15689,7 +15720,7 @@
 }
 ]
 },
-"stargazerCount": 1115
+"stargazerCount": 1116
 },
 "bitmovin/skills": {
 "description": "AI coding agent skill for integrating the Bitmovin Web Player SDK",
@@ -15812,7 +15843,7 @@
 }
 ]
 },
-"stargazerCount": 200
+"stargazerCount": 201
 },
 "blackrock/advisor-center-agent-skills": {
 "description": null,
@@ -15835,7 +15866,7 @@
 },
 "blader/humanizer": {
 "description": "Agent skill that removes signs of AI-generated writing from text",
-"forkCount": 6680,
+"forkCount": 6703,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -15848,7 +15879,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-19T23:47:48Z",
+"pushedAt": "2026-12-24T07:18:52Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -15893,7 +15924,7 @@
 }
 ]
 },
-"stargazerCount": 83762
+"stargazerCount": 84070
 },
 "blaxel-ai/agent-skills": {
 "description": null,
@@ -16177,7 +16208,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/179845300?s=160&u=896df24d40ac7a48ea6155a8f25908e087db40ff&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-20T02:48:27Z",
+"pushedAt": "2026-12-23T19:58:06Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -16240,7 +16271,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-22T21:41:06Z",
+"pushedAt": "2026-12-23T13:23:21Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -16968,7 +16999,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "brilliantdirectories/brilliant-directories-mcp",
-"openGraphImageUrl": "https://opengraph.githubassets.com/6533df1e8119f980f8ee6a03e22c68a4443c913b2443089b1ab24d2d6939e448/brilliantdirectories/brilliant-directories-mcp",
+"openGraphImageUrl": "https://opengraph.githubassets.com/99b9b4a00eb791ee57b2151e662f8dd531ba41029b83945927a8696881e038f0/brilliantdirectories/brilliant-directories-mcp",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/277158031?s=160&v=4"
 },
@@ -17020,7 +17051,7 @@
 }
 ]
 },
-"stargazerCount": 21
+"stargazerCount": 22
 },
 "brizzai/brizz-cli": {
 "description": "Brizz CLI - distribution repo for compiled binaries, install scripts, and Claude Code plugin manifests",
@@ -17704,7 +17735,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/155080353?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-03-19T03:28:58Z",
+"pushedAt": "2026-12-23T14:09:43Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -17867,20 +17898,20 @@
 },
 "cairn-ink/cairn-memory": {
 "description": "Cairn.ink Memory: lightweight cross-session memory for AI agents, with receipts.",
-"forkCount": 23,
+"forkCount": 29,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "Cairn-ink/cairn-memory",
-"openGraphImageUrl": "https://opengraph.githubassets.com/903ac1717ce02f912da66df8cb1ed2ea73fc469b8df7fbfa565901c5161a11b3/Cairn-ink/cairn-memory",
+"openGraphImageUrl": "https://opengraph.githubassets.com/6fcb6c85e5c519c6ce721fad187e53c9b5e810eb2ddd3bb9ee3c37b68912317d/Cairn-ink/cairn-memory",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/285041350?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T12:17:24Z",
+"pushedAt": "2026-12-24T12:10:39Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -17925,7 +17956,7 @@
 }
 ]
 },
-"stargazerCount": 107
+"stargazerCount": 127
 },
 "cala-ai/cala-claude-plugin": {
 "description": "Cala plugin for Claude Desktop",
@@ -18212,7 +18243,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "canva-sdks/canva-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/3a6a6c786ad3dcd0da33c0268e4595d1db6b7136b305ad0d41af49e805d2cff3/canva-sdks/canva-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ba1dfd4f0096179cbc6a5324343cba5631442c351473af77a1a0e0586140d414/canva-sdks/canva-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/105837515?s=160&v=4"
 },
@@ -18223,7 +18254,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 215
+"stargazerCount": 216
 },
 "cap-js/mcp-server": {
 "description": "MCP server for AI-assisted development of CAP applications",
@@ -18233,7 +18264,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "cap-js/mcp-server",
-"openGraphImageUrl": "https://opengraph.githubassets.com/2c414a52524f518bb7888d071acb1d6866f4612e1659384e78927dc1ba28ccc8/cap-js/mcp-server",
+"openGraphImageUrl": "https://opengraph.githubassets.com/85023fd16f7cc217faab1f4c2369cfda0beefe4bc44ffa4f2e059eabefc1d459/cap-js/mcp-server",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/117299792?s=160&v=4"
 },
@@ -18285,7 +18316,7 @@
 }
 ]
 },
-"stargazerCount": 121
+"stargazerCount": 122
 },
 "carbide-work/claude-plugin": {
 "description": "Claude Code plugin for Carbide contracting operations",
@@ -18300,7 +18331,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/157548618?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T03:46:11Z",
+"pushedAt": "2026-12-24T01:48:37Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -18401,7 +18432,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/76825875?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-11-06T20:35:50Z",
+"pushedAt": "2026-12-23T18:40:56Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -18433,7 +18464,7 @@
 "primaryLanguage": {
 "name": "HTML"
 },
-"pushedAt": "2026-12-23T10:23:04Z",
+"pushedAt": "2026-12-23T19:58:31Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -18910,7 +18941,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-23T07:58:49Z",
+"pushedAt": "2026-12-24T11:57:44Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -19542,7 +19573,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "channelroom-studio/ai-youtube-os",
-"openGraphImageUrl": "https://opengraph.githubassets.com/d39d33328da32f4c220bc4fe017b800b648d348e5eb643d9e7f966c951d0ece8/channelroom-studio/ai-youtube-os",
+"openGraphImageUrl": "https://opengraph.githubassets.com/cb75b9c84e400c7e2cf6bfe35e36396d651267a354e8253496a13cdc21d4fb70/channelroom-studio/ai-youtube-os",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/335030790?s=160&v=4"
 },
@@ -19574,7 +19605,7 @@
 }
 ]
 },
-"stargazerCount": 1
+"stargazerCount": 2
 },
 "charmshots/plugin": {
 "description": "Charmshots plugin for existing photoshoots and photo library review",
@@ -20441,7 +20472,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-03T04:56:23Z",
+"pushedAt": "2026-12-24T00:24:33Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -20732,7 +20763,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-06-11T15:23:16Z",
+"pushedAt": "2026-12-24T08:12:23Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -20914,7 +20945,7 @@
 },
 "clidey/whodb": {
 "description": "Where data access meets operational intelligence",
-"forkCount": 250,
+"forkCount": 249,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -20927,7 +20958,7 @@
 "primaryLanguage": {
 "name": "Go"
 },
-"pushedAt": "2026-12-23T03:24:06Z",
+"pushedAt": "2026-12-24T11:50:53Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -20972,7 +21003,7 @@
 }
 ]
 },
-"stargazerCount": 5086
+"stargazerCount": 5087
 },
 "clientgen/clientgen-reach": {
 "description": "ClientGen Reach plugin for Claude: advisor postcards, handwritten notes and personal pages with real proofs, prices and firm review.",
@@ -21078,7 +21109,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "ClipWave-io/resumenext-plugins",
-"openGraphImageUrl": "https://opengraph.githubassets.com/f4a0e4962278b4c5f8b038cb45ce35e9314f4ece8d15f2a3e552279bc5173eff/ClipWave-io/resumenext-plugins",
+"openGraphImageUrl": "https://opengraph.githubassets.com/3a2a4314b96b0cf557c04e16df2727a8414674dbeb59394fa36097eeaf1089fa/ClipWave-io/resumenext-plugins",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/273074599?s=160&v=4"
 },
@@ -21087,7 +21118,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 3
+"stargazerCount": 4
 },
 "cljiahao/templatecentral": {
 "description": "Production-ready scaffolding for Next.js, Vite+React, FastAPI, and NestJS \u2014 one prompt to a fully configured project with auth, database, testing, and Docker. ",
@@ -21104,7 +21135,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-23T10:24:44Z",
+"pushedAt": "2026-12-24T12:24:18Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -21195,13 +21226,13 @@
 },
 "cloudflare/skills": {
 "description": "Skills for teaching agents how to build on Cloudflare.",
-"forkCount": 398,
+"forkCount": 399,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "cloudflare/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/b104ec5b53fd3b1b6e7eb35bad851d9227752872276bab2d5527076f67654072/cloudflare/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/a30857e1b8f4ed51ec3aa5997b7e0c1ec49c02a3abd1cdcb9a970436b9579400/cloudflare/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/314135?s=160&v=4"
 },
@@ -21233,7 +21264,7 @@
 }
 ]
 },
-"stargazerCount": 3765
+"stargazerCount": 3772
 },
 "cloudinary-devs/cloudinary-plugin": {
 "description": "Cloudinary's official Cursor/Claude Code plugins",
@@ -21553,7 +21584,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/1834093?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-15T15:12:50Z",
+"pushedAt": "2026-12-23T15:20:47Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -21796,20 +21827,20 @@
 },
 "coderabbitai/skills": {
 "description": null,
-"forkCount": 33,
+"forkCount": 35,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "coderabbitai/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/a909f6863833c27ea72f8715f8d6216474bbafb97dc17306c85ebddff78db0d2/coderabbitai/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/3916d4714f9275c4e1993c05961aba59e7c21753e759470a2f4c95230ed1fbef/coderabbitai/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/132028505?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T09:42:01Z",
+"pushedAt": "2026-12-24T05:56:59Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -21819,7 +21850,7 @@
 }
 ]
 },
-"stargazerCount": 263
+"stargazerCount": 264
 },
 "codyhxyz/first-principles-review": {
 "description": "Claude Code skill that reviews codebases top-down: WHY (goal) \u2192 WHAT (architecture) \u2192 HOW (implementation) \u2192 improvements ranked by leverage.",
@@ -22260,7 +22291,7 @@
 },
 "conductor-oss/conductor-skills": {
 "description": "SKILLS.md for Conductor",
-"forkCount": 13,
+"forkCount": 14,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -22302,13 +22333,13 @@
 },
 "confident-ai/deepeval": {
 "description": "The LLM Evaluation Framework",
-"forkCount": 2523,
+"forkCount": 2536,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "confident-ai/deepeval",
-"openGraphImageUrl": "https://opengraph.githubassets.com/a8cf8ed66705f9f718fdc121f25b57a43d482d556bf191408305f49e46af7b1c/confident-ai/deepeval",
+"openGraphImageUrl": "https://opengraph.githubassets.com/310f015f4f8b3d61b24fe96b49c591ffee2fd030e152afaeb423a03807b03801/confident-ai/deepeval",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/130858411?s=160&v=4"
 },
@@ -22350,7 +22381,7 @@
 }
 ]
 },
-"stargazerCount": 20436
+"stargazerCount": 20457
 },
 "confluentinc/agent-skills": {
 "description": "AI agent skills for stream processing and event streaming",
@@ -22367,7 +22398,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T00:06:48Z",
+"pushedAt": "2026-12-24T00:06:06Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -22491,7 +22522,7 @@
 }
 ]
 },
-"stargazerCount": 56
+"stargazerCount": 57
 },
 "contentasoftware/contenta-converter-plugin": {
 "description": "Contenta Photo Converter (the Contenta Converter app) MCP server + skill for AI agents (Cursor, Claude Code, Codex, VS Code...) on Windows: batch image conversion on local files",
@@ -22508,7 +22539,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-11-27T14:10:52Z",
+"pushedAt": "2026-12-23T13:50:47Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -22529,7 +22560,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-11-27T14:10:55Z",
+"pushedAt": "2026-12-23T13:50:51Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -22550,7 +22581,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-11-27T14:10:58Z",
+"pushedAt": "2026-12-23T13:50:54Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -22571,7 +22602,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-11-27T14:11:01Z",
+"pushedAt": "2026-12-23T13:50:58Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -22627,7 +22658,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "context-dot-dev/claude-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/5720fbd54be4a18fc89074b0cf5edd8106ff69c7192a51b10ad52d33aa9971a6/context-dot-dev/claude-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/b2c3e3a9ae2d9c56bbf298c8df9554173e8005c7da7e4639edf33d0d9a3c2414/context-dot-dev/claude-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/168444613?s=160&v=4"
 },
@@ -22677,7 +22708,7 @@
 }
 ]
 },
-"stargazerCount": 3
+"stargazerCount": 4
 },
 "contezza-ai/contezza-plugins": {
 "description": "Contezza AI - trusted merchant knowledge for AI agents. Claude Code plugins.",
@@ -22713,7 +22744,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T12:11:55Z",
+"pushedAt": "2026-12-23T19:33:23Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -22800,7 +22831,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-23T11:34:50Z",
+"pushedAt": "2026-12-24T12:06:15Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -22879,7 +22910,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/29643909?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T11:00:34Z",
+"pushedAt": "2026-12-24T01:16:47Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -23135,7 +23166,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/5533450?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-21T17:33:07Z",
+"pushedAt": "2026-12-23T14:34:01Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -23156,7 +23187,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-11-25T14:45:13Z",
+"pushedAt": "2026-12-23T14:43:49Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -24132,7 +24163,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "cuellarfr/design-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/e523a04034eb3338588b5909be230b2323429361276c0640479afbdc8baa71ae/cuellarfr/design-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/aab13e611028927b6190587b10a1cd418c79c1bb303be019993e0f0045a716fe/cuellarfr/design-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/1194799?s=160&u=81d8f9317346571009dc6ecabfa2e60b53a58253&v=4"
 },
@@ -24184,7 +24215,7 @@
 }
 ]
 },
-"stargazerCount": 161
+"stargazerCount": 164
 },
 "curlymolelabs/supericons": {
 "description": "Semantic SVG icon search, previews, and recommendations for AI coding agents.",
@@ -24935,7 +24966,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "danielwh2/cuelume",
-"openGraphImageUrl": "https://opengraph.githubassets.com/830da202a115d784bb58852f19c4f8e4c7038c3dca104da9452db49625158f16/danielwh2/cuelume",
+"openGraphImageUrl": "https://opengraph.githubassets.com/2ac72cc2650723bd5767ffd2fe5728b492386b12f0cc377b698cb629b05a60d7/danielwh2/cuelume",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/51721416?s=160&u=a53aadfbc20c6bdcb50cc7846a9e13f8fc8d110e&v=4"
 },
@@ -24946,7 +24977,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 2150
+"stargazerCount": 2151
 },
 "dankosik/fastify-backend-skills": {
 "description": "Small, independent agent skills for idiomatic TypeScript and Fastify backend development.",
@@ -25361,11 +25392,11 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T08:22:21Z",
+"pushedAt": "2026-12-24T08:23:37Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 448
+"stargazerCount": 449
 },
 "datadog-labs/claude-code-plugin": {
 "description": "Home of the Datadog plugin for Claude Code",
@@ -25596,7 +25627,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/124882136?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-01T15:51:29Z",
+"pushedAt": "2026-12-24T08:46:28Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -25677,7 +25708,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-19T01:18:37Z",
+"pushedAt": "2026-12-23T13:36:00Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -25875,7 +25906,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-15T13:35:41Z",
+"pushedAt": "2026-12-24T07:35:54Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -26014,14 +26045,14 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "davila7/claude-code-templates",
-"openGraphImageUrl": "https://opengraph.githubassets.com/127d1b65cb3357e48587566e7f931e335c2de7a50b02e7cabe73aa849d550e2d/davila7/claude-code-templates",
+"openGraphImageUrl": "https://opengraph.githubassets.com/cfb7d7f65c55d10f64f09ef3e4639100d835f30e5b56580cd16a5b8d443fea96/davila7/claude-code-templates",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/6216945?s=160&u=9cea1838e2bdb1dbfbdb657cf54d1166bd52fc0b&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T03:14:20Z",
+"pushedAt": "2026-12-24T06:45:19Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -26066,7 +26097,7 @@
 }
 ]
 },
-"stargazerCount": 35194
+"stargazerCount": 35202
 },
 "daxgoon/tula": {
 "description": "LLM-native code quality, security, and documentation analysis on a 1000-point scale",
@@ -26537,7 +26568,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T18:40:17Z",
+"pushedAt": "2026-12-24T07:04:29Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -26908,7 +26939,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-22T23:42:37Z",
+"pushedAt": "2026-12-23T22:24:21Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -27012,7 +27043,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-20T03:18:45Z",
+"pushedAt": "2026-12-24T09:45:18Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -27207,7 +27238,7 @@
 "primaryLanguage": {
 "name": "PowerShell"
 },
-"pushedAt": "2026-12-21T15:52:37Z",
+"pushedAt": "2026-12-24T04:46:09Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -27309,7 +27340,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/343125058?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-22T06:14:05Z",
+"pushedAt": "2026-12-23T22:33:09Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -27678,7 +27709,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T10:12:03Z",
+"pushedAt": "2026-12-24T10:28:25Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -28272,7 +28303,7 @@
 "primaryLanguage": {
 "name": "HTML"
 },
-"pushedAt": "2026-12-17T22:02:20Z",
+"pushedAt": "2026-12-23T23:48:04Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -28664,7 +28695,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-11-21T11:58:11Z",
+"pushedAt": "2026-12-23T12:42:43Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -29346,7 +29377,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/60463266?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T07:57:26Z",
+"pushedAt": "2026-12-23T19:36:11Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -30183,13 +30214,13 @@
 },
 "egorfedorov/claude-context-optimizer": {
 "description": "Claude Code plugin that tracks token usage, identifies wasted context, and saves 30-50% on API costs. Heatmaps, ROI reports, budget alerts, efficiency scores, git-aware suggestions \u2014 all local, zero config.",
-"forkCount": 15,
+"forkCount": 16,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "egorfedorov/claude-context-optimizer",
-"openGraphImageUrl": "https://opengraph.githubassets.com/81748867df2d1c6391071a78f27a72ca2080a2bef68bebe66c7f51e69ca53c67/egorfedorov/claude-context-optimizer",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ed4eb70f55e841b941b408e21457ebe4c2d4ba3c316d1efbdd992566a67cfa8c/egorfedorov/claude-context-optimizer",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/379371?s=160&u=02f0797f2c6c27248c462092635524d9b0466226&v=4"
 },
@@ -30241,7 +30272,7 @@
 }
 ]
 },
-"stargazerCount": 163
+"stargazerCount": 164
 },
 "eigenwise/atomic-agents": {
 "description": "Building AI agents, atomically",
@@ -30916,7 +30947,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-18T02:29:38Z",
+"pushedAt": "2026-12-23T17:27:37Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -30995,7 +31026,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-09-29T21:12:57Z",
+"pushedAt": "2026-12-24T11:59:53Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -31176,13 +31207,13 @@
 },
 "epicgames/unreal-engine-skills-for-claude-code-plugin": {
 "description": null,
-"forkCount": 252,
+"forkCount": 255,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "EpicGames/unreal-engine-skills-for-claude-code-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/c27e6e7b44f7adeb0e036d100781e995445b1e39d53f2de7319472efea8bec0b/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/321eeff3b1834b82502d223da82b48a344e8d308ed76c4a3b866ac5149119b39/EpicGames/unreal-engine-skills-for-claude-code-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/6615685?s=160&v=4"
 },
@@ -31193,7 +31224,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 2227
+"stargazerCount": 2239
 },
 "epogonii/ccfind": {
 "description": "Full-text BM25 search across your past Claude Code sessions. Finds the conversation where something was actually discussed and hands you the command to resume it. Fully local.",
@@ -31839,13 +31870,13 @@
 },
 "exa-labs/exa-mcp-server": {
 "description": "Exa MCP for web search and web crawling!",
-"forkCount": 429,
+"forkCount": 428,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "exa-labs/exa-mcp-server",
-"openGraphImageUrl": "https://opengraph.githubassets.com/0e25b3597a04dc179455e0ad1dc04c3490c2b886ee8e51b3743055d4762a40ed/exa-labs/exa-mcp-server",
+"openGraphImageUrl": "https://opengraph.githubassets.com/cad7e1ee0eb716a2159ad636cd1cd9461f105b1ae0766fd21d50031de4198eeb/exa-labs/exa-mcp-server",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/77906174?s=160&v=4"
 },
@@ -31897,7 +31928,7 @@
 }
 ]
 },
-"stargazerCount": 5364
+"stargazerCount": 5371
 },
 "exovian-developments/waves-cowork-plugin": {
 "description": "[OBSOLETE] Historical only \u2014 superseded by Exovian's closed, token-gated distribution (ADR-0004). Not maintained.",
@@ -31949,7 +31980,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "expo/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/710840578c7ba7e1a482ec45de586bd14f5bc645c44f6d367b5796562ce085d6/expo/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/3d6be6864eff43ee63c14cd5bcb74b90452bb8a0101c656b8549b96eda11f5bc/expo/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/12504344?s=160&v=4"
 },
@@ -31960,7 +31991,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 4443
+"stargazerCount": 4456
 },
 "extend-hq/extend-agent-plugin": {
 "description": "Extend document processing for agents: plugin bundling the hosted Extend MCP server with platform and CLI skills (Agent Plugins + Claude plugin formats)",
@@ -32232,7 +32263,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "ezrover/ESP32-AI-Agent-Skill",
-"openGraphImageUrl": "https://opengraph.githubassets.com/e18baa65e7bdcc356796e5678ce2fe228e1dec9e9cc6ef9f6881cb4df8cbbdb2/ezrover/ESP32-AI-Agent-Skill",
+"openGraphImageUrl": "https://opengraph.githubassets.com/3c1fb3a30dccadd6932163a5d2f783cf1ab8de606abaa701217e4b945177ee86/ezrover/ESP32-AI-Agent-Skill",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/1473932?s=160&u=0b716ef90822ba79538da0fc1d261a3a047f935f&v=4"
 },
@@ -32243,7 +32274,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 71
+"stargazerCount": 72
 },
 "facade-ui/skill": {
 "description": "Claude Code skill: build accessible marketing pages with Facade UI sections and templates via the shadcn CLI",
@@ -32990,7 +33021,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-21T18:19:02Z",
+"pushedAt": "2026-12-23T23:41:25Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -33043,7 +33074,7 @@
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "figma/mcp-server-guide",
-"openGraphImageUrl": "https://opengraph.githubassets.com/04f9d92feee91d3779be6e8861269631ad930e58a27dcb5f2cbde41beacc46c1/figma/mcp-server-guide",
+"openGraphImageUrl": "https://opengraph.githubassets.com/badbb99729578b67197e25cdbf91fcf5829316a69a27b16d0807016ebf1945b4/figma/mcp-server-guide",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/5155369?s=160&v=4"
 },
@@ -33054,7 +33085,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 2653
+"stargazerCount": 2656
 },
 "filestack/filestack-claude-plugin": {
 "description": "Official Claude Code plugin for [Filestack](https://www.filestack.com) \u2014 upload files, build transformations, and generate security policies directly from Claude Code.",
@@ -33090,7 +33121,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/36852165?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-11-20T18:28:01Z",
+"pushedAt": "2026-12-23T20:57:36Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -33138,21 +33169,62 @@
 "stargazerCount": 0
 },
 "fin3000/fin3000-ai-plugins": {
-"description": "OpenAI/Codex and Claude Code plugins for Fin3000",
+"description": "Fin3000 \u2013 die AI-First-Buchhaltungsl\u00f6sung aus Deutschland. Buchhaltung selber machen lassen. Verbinde Claude Code per MCP mit Fin3000. Dein KI-Agent schreibt Rechnungen, ordnet Belege zu und bucht nach DATEV. Er bereitet deine Umsatzsteuer-Voranmeldung f\u00fcr den ELSTER-Versand vor. F\u00fcr Selbstst\u00e4ndige und Unternehmen jeder Gr\u00f6\u00dfe.",
 "forkCount": 0,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "Fin3000/fin3000-ai-plugins",
-"openGraphImageUrl": "https://opengraph.githubassets.com/4fd431c8133f7aa6adb1a9620244d8dc8d2afd53bdc574d722b3099603e8104d/Fin3000/fin3000-ai-plugins",
+"openGraphImageUrl": "https://opengraph.githubassets.com/1ac6485458109cf0b31a6e420c5af69886d93ac52a7d0be2b1f0ef96711e3c30/Fin3000/fin3000-ai-plugins",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/328296376?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T10:41:12Z",
+"pushedAt": "2026-12-24T08:18:21Z",
 "repositoryTopics": {
-"nodes": []
+"nodes": [
+{
+"topic": {
+"name": "buchhaltung"
+}
+},
+{
+"topic": {
+"name": "claude-code"
+}
+},
+{
+"topic": {
+"name": "claude-code-marketplace"
+}
+},
+{
+"topic": {
+"name": "claude-code-plugin"
+}
+},
+{
+"topic": {
+"name": "fin3000"
+}
+},
+{
+"topic": {
+"name": "mcp"
+}
+},
+{
+"topic": {
+"name": "oauth"
+}
+},
+{
+"topic": {
+"name": "accounting"
+}
+}
+]
 },
 "stargazerCount": 0
 },
@@ -33883,13 +33955,13 @@
 },
 "flutter/agent-plugins": {
 "description": null,
-"forkCount": 200,
+"forkCount": 201,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "BSD-3-Clause"
 },
 "nameWithOwner": "flutter/agent-plugins",
-"openGraphImageUrl": "https://opengraph.githubassets.com/d36e3210dbc4501f8d1498a84cf6fb2ebdd23ec1126c6c832cab557b45cbdfee/flutter/agent-plugins",
+"openGraphImageUrl": "https://opengraph.githubassets.com/cb32287529f43c3cff526ef729abdbc479816b8110960db2a3d49ae7bc731c4b/flutter/agent-plugins",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/14101776?s=160&v=4"
 },
@@ -33900,7 +33972,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 3266
+"stargazerCount": 3275
 },
 "flybestorg-cyber/flybest-connector": {
 "description": "FlyBest MCP server \u2014 AI travel booking for Claude & ChatGPT: live hotel rates with preferred travel-advisor benefits (daily breakfast, hotel credit, upgrades) on top of your own hotel points and status. Run by Jay Yan, Virtuoso advisor with Coastline Travel Advisors, a licensed agency (CST 2040360-40). Free; hotels only.",
@@ -33996,7 +34068,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/47833551?s=160&u=20da022e7661747e2d2a522f4793f2b372912785&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-11-10T17:58:03Z",
+"pushedAt": "2026-12-24T04:25:09Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -34004,13 +34076,13 @@
 },
 "forcedotcom/sf-skills": {
 "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-"forkCount": 482,
+"forkCount": 485,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "forcedotcom/sf-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/59c8c3551a75ba8483cc27333ee328f3443cc73bc06f2b85fe90d1bd5f00a055/forcedotcom/sf-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/2eec570009108a46746ea74f04da8974ab5af666ce53906fededf10432251132/forcedotcom/sf-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/464563?s=160&v=4"
 },
@@ -34021,7 +34093,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 1793
+"stargazerCount": 1796
 },
 "formify-e-sign/formify-skills": {
 "description": "AI agent skills for SMB e-signing \u2014 build fillable PDF forms, send contracts for signature, publish a public signing link your website's form can prefill, verify signers with BankID or an ID scan, and track everything after the send. Claude, ChatGPT, Codex, Cursor via MCP.",
@@ -34100,7 +34172,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-22T15:57:04Z",
+"pushedAt": "2026-12-23T15:40:19Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -34473,18 +34545,18 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "freee/freee-mcp",
-"openGraphImageUrl": "https://opengraph.githubassets.com/3f920c6b35e1d4e339b8ec1740ba9dcbef3d8769b3b3a4fbdf7d0a92355cc55d/freee/freee-mcp",
+"openGraphImageUrl": "https://opengraph.githubassets.com/28b4f2356c851eb9f9b20540dfce1050f4f2620cacc69880a13c63e209bcb684/freee/freee-mcp",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/13896447?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-22T15:32:55Z",
+"pushedAt": "2026-12-24T01:19:28Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 535
+"stargazerCount": 536
 },
 "fullenrich/fullenrich-skills": {
 "description": "List of skills.md for Claude. Usage for Claude, MCP and Plugin",
@@ -34556,7 +34628,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/33756472?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-22T20:48:35Z",
+"pushedAt": "2026-12-23T15:52:47Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -35003,7 +35075,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "galiacheng/mindmap-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/856c5f034f5273d7af85e943d71d60f76aa9577d50666a36104c041d91e9b5a5/galiacheng/mindmap-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/cfc2f1c02a0daa4b3aaa7b28d479059e2134c2c8e982bf047fb55d0ccea7beee/galiacheng/mindmap-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/59823457?s=160&u=2c17c49180b76fd569089946d04cf0828de243b1&v=4"
 },
@@ -35040,7 +35112,7 @@
 }
 ]
 },
-"stargazerCount": 35
+"stargazerCount": 36
 },
 "gardiboy95/awayfolk-plugin": {
 "description": "Awayfolk, a shared trip planner for Claude and ChatGPT: the Claude plugin for the remote MCP server at awayfolk.app/mcp. Make more of going away.",
@@ -35099,13 +35171,13 @@
 },
 "garethmanning/claude-education-skills": {
 "description": "Evidence-based teaching & curriculum plugin (educator-toolkit) + 165 open-source Agent Skills for Claude, Google Antigravity, OpenAI Codex & Hermes.",
-"forkCount": 161,
+"forkCount": 162,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "NOASSERTION"
 },
 "nameWithOwner": "GarethManning/education-agent-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/e14eab9548f2b14a7fe09916c2c6909c004bf240d2fd5b23465c415f59acde91/GarethManning/education-agent-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/8f235ce4c5af827754286a52fe79d2e2a6e42af0baddb2b8d824337e191c48c4/GarethManning/education-agent-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/201359850?s=160&u=57d4611e3933e1a8f6dcd73e2004ac0f5e5aa514&v=4"
 },
@@ -35157,7 +35229,7 @@
 }
 ]
 },
-"stargazerCount": 1180
+"stargazerCount": 1182
 },
 "garg-aayush/cv-skills": {
 "description": null,
@@ -35195,7 +35267,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T10:14:49Z",
+"pushedAt": "2026-12-24T12:21:38Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -35677,18 +35749,18 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "GoogleCloudPlatform/data-agent-kit-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/2b57fae6cc816c1fd8f7138781129eabcb4b610c02af1b507b8885dbea8a484b/GoogleCloudPlatform/data-agent-kit-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c7876d8d0d694c81ee065c7049aea066cc6c7290376a83c3248d1658f95fc4a1/GoogleCloudPlatform/data-agent-kit-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/2810941?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T09:25:54Z",
+"pushedAt": "2026-12-23T22:18:45Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 269
+"stargazerCount": 270
 },
 "gemini-cli-extensions/dataproc": {
 "description": "Skills for Dataproc",
@@ -37033,7 +37105,7 @@
 "spdxId": "CC0-1.0"
 },
 "nameWithOwner": "ghaida/intent",
-"openGraphImageUrl": "https://opengraph.githubassets.com/85a11de6e7b52c745ab3321ea87add8a042fb7d814b195823272d582574de086/ghaida/intent",
+"openGraphImageUrl": "https://opengraph.githubassets.com/9c8fe1a2acec2d251098c572c1e795dbf7ef155dfd5a0f50e76544b0a4f9b616/ghaida/intent",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/342672?s=160&u=9b97c74cf1dded1bddc92f71da7b9c96c3bcd35a&v=4"
 },
@@ -37162,7 +37234,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "GitbookIO/gitbook-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/356d3fa6434a2966c349d715d764cb05479fb0b8c77a33abfdc4886c614123f8/GitbookIO/gitbook-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/e928d85f9af64a3fc67e2173de092236f21a43cf45dad41ed654d2ea68bc5aeb/GitbookIO/gitbook-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/7111340?s=160&v=4"
 },
@@ -37173,7 +37245,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 30
+"stargazerCount": 31
 },
 "gitcloned/senior-developer": {
 "description": "A Claude Code skill that works on GitHub issues like a senior developer \u2014 structured analysis, TDD implementation, and clean PR delivery.",
@@ -37198,20 +37270,20 @@
 },
 "github/github-mcp-server": {
 "description": "GitHub's official MCP Server",
-"forkCount": 5615,
+"forkCount": 5624,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "github/github-mcp-server",
-"openGraphImageUrl": "https://opengraph.githubassets.com/69742420962e93d984c3cd123e6a48965dc9542055b6b31744b0a4df74a21881/github/github-mcp-server",
+"openGraphImageUrl": "https://opengraph.githubassets.com/aa7832b148c2b54cdaace3c11d2948102d92e12dd79a47ca8d4b44895dd0319f/github/github-mcp-server",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/9919?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Go"
 },
-"pushedAt": "2026-12-23T12:11:52Z",
+"pushedAt": "2026-12-24T12:24:33Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -37231,7 +37303,7 @@
 }
 ]
 },
-"stargazerCount": 35498
+"stargazerCount": 35512
 },
 "gitkraken/claude-plugin": {
 "description": null,
@@ -37798,18 +37870,18 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "golf-data/golf",
-"openGraphImageUrl": "https://opengraph.githubassets.com/f2fb61efe41eb6f07bf11cc581c3a7d9b815296c472eca9c2f33b35aeb98915e/golf-data/golf",
+"openGraphImageUrl": "https://opengraph.githubassets.com/d829f352cc2de282a755106660f7ffc15ba3f39217e935c7bae75f479c26fcd9/golf-data/golf",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/162509852?s=160&u=b985fbcf1a864bef0c9ea3e81e33dccd41188a9b&v=4"
 },
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-21T18:31:17Z",
+"pushedAt": "2026-12-23T19:20:45Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 4
+"stargazerCount": 5
 },
 "gomboc-ai/gomboc-community-skills": {
 "description": "Agent skills for using Gomboc Community Edition (managed by tfc-github)",
@@ -37853,13 +37925,13 @@
 },
 "googlechrome/modern-web-guidance": {
 "description": "Keep your coding agent up to date with the latest web best practices",
-"forkCount": 1408,
+"forkCount": 1409,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "GoogleChrome/modern-web-guidance",
-"openGraphImageUrl": "https://opengraph.githubassets.com/285154ece0c5648dc48b5aed8be5f6d4e9663bd751bf8dee2218e529c4b6b784/GoogleChrome/modern-web-guidance",
+"openGraphImageUrl": "https://opengraph.githubassets.com/446693d2d3059a81a56cabeaba1360d872e2a3c506d0b8fc86014923170238a3/GoogleChrome/modern-web-guidance",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/1778935?s=160&v=4"
 },
@@ -37868,7 +37940,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 31444
+"stargazerCount": 31487
 },
 "gopigment/ai-plugins": {
 "description": "Pigment plugins for AI",
@@ -38116,7 +38188,7 @@
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "grayskripko/marketing-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/d3d3f2fa98ea699b0e1f61d05b68140284e49758d45eaa172941cced70a699ec/grayskripko/marketing-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/5dcd719beea5722c6b479e96b4a56e2391f1510b9717788a2233ce47f5ec0ac9/grayskripko/marketing-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/10427026?s=160&u=3287640487bacbf6094c3360c26d6ad2f68506e3&v=4"
 },
@@ -38125,7 +38197,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 18
+"stargazerCount": 19
 },
 "grecahouse/greca-house-claude-plugin": {
 "description": "Greca House: Greek property search, dated asking-price research and buying-cost estimates for Claude (read-only MCP connector)",
@@ -38351,7 +38423,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-22T23:28:05Z",
+"pushedAt": "2026-12-23T21:25:51Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -39596,7 +39668,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-05-27T23:53:17Z",
+"pushedAt": "2026-12-23T19:50:04Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -40502,7 +40574,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "roli-lpci/rule-audit",
-"openGraphImageUrl": "https://opengraph.githubassets.com/0999355ceb6a612ffdccb545ef69b571e283f300e783ea94dd557886eb891a7e/roli-lpci/rule-audit",
+"openGraphImageUrl": "https://opengraph.githubassets.com/97945602977286a3f108aebc866ae46cea9c5be75dfdc02c56843c97de0aec7e/roli-lpci/rule-audit",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/244266141?s=160&u=64324e057c8b3859cdd3d907536823ca2152578f&v=4"
 },
@@ -40554,11 +40626,11 @@
 }
 ]
 },
-"stargazerCount": 3
+"stargazerCount": 4
 },
 "hesreallyhim/awesome-claude-code": {
 "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
-"forkCount": 5113,
+"forkCount": 5116,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "NOASSERTION"
@@ -40571,7 +40643,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T12:08:26Z",
+"pushedAt": "2026-12-24T12:08:08Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -40616,7 +40688,7 @@
 }
 ]
 },
-"stargazerCount": 60587
+"stargazerCount": 60660
 },
 "hetcreep/coalmine": {
 "description": "Nine quality-canary skills for AI coding agents - code health, world-class rule completeness, grounding, supply chain, resilience, drift & more - plus the auto-cadence hooks that run them unprompted at session start and session end. Cross-agent, consent-gated, token-lean.",
@@ -40633,7 +40705,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T02:27:01Z",
+"pushedAt": "2026-12-24T04:55:11Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -41032,7 +41104,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "honeycombio/agent-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/2382de0b9b4b84e7fadfef3c76373d789d56b134c657d5230ebb71b7cbcfa04b/honeycombio/agent-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/1be56f1a5f9677adbcdcc9b009bf5a47394a288338a510929b74006f115b5a29/honeycombio/agent-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/15988027?s=160&v=4"
 },
@@ -41043,7 +41115,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 28
+"stargazerCount": 29
 },
 "honeydew-ai/honeydew-ai-coding-agents-plugins": {
 "description": "Honeydew AI plugins for coding agents (Claude Code, Codex, Cursor, Github Copilot, Gemini, etc...)",
@@ -41134,7 +41206,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T06:11:03Z",
+"pushedAt": "2026-12-24T06:11:10Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -41360,7 +41432,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "huggingface/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/04f77f29fdbd15f329646da26d6a00b94fab9f7e8e21bdc8c38c07cb5d01ee4f/huggingface/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/cbf5196df2a4dd4cbc5717a7fe4c5bef7ed52f2bfe170eaacbabb895f2f31c1f/huggingface/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?s=160&v=4"
 },
@@ -41371,7 +41443,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 11555
+"stargazerCount": 11558
 },
 "humanleap/toolrouter-mcp": {
 "description": "Build and test tools locally over MCP, CLI and HTTP. Connect agents to ToolRouter\u2019s hosted catalog. MIT provider kit and MCP client.",
@@ -41471,7 +41543,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T09:07:06Z",
+"pushedAt": "2026-12-24T08:30:14Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -41635,7 +41707,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T03:23:18Z",
+"pushedAt": "2026-12-23T23:28:35Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -41741,7 +41813,7 @@
 "spdxId": "NOASSERTION"
 },
 "nameWithOwner": "i-afaqrashid/claude-animation-studio",
-"openGraphImageUrl": "https://opengraph.githubassets.com/ad698b80a28d4478f75d32c18f444f834b955d6a22fd6362a17db8b276a58ac8/i-afaqrashid/claude-animation-studio",
+"openGraphImageUrl": "https://opengraph.githubassets.com/39c6fd2cab00f3710a2f5b74cd3775cea408329764df8a3a9668721e43db8baf/i-afaqrashid/claude-animation-studio",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/72761449?s=160&v=4"
 },
@@ -41778,7 +41850,7 @@
 }
 ]
 },
-"stargazerCount": 36
+"stargazerCount": 37
 },
 "i-ops-hq/assurance": {
 "description": "Your AI agent says it's done. Assurance tells you what it didn't check.",
@@ -42055,7 +42127,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/294827299?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-04T22:06:11Z",
+"pushedAt": "2026-12-23T17:20:50Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -42565,14 +42637,14 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "imgly/codesign",
-"openGraphImageUrl": "https://opengraph.githubassets.com/6a4345c1389c97a34f7748393d485f23e5a9bf82aeddd11991a0f5a5ea72d268/imgly/codesign",
+"openGraphImageUrl": "https://opengraph.githubassets.com/1a489517a0b1f22e06ca76a5befe11841e9bb4ed31ba0c7ffb062691c15492c0/imgly/codesign",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/51164587?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T11:01:51Z",
+"pushedAt": "2026-12-23T15:04:14Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -42617,7 +42689,7 @@
 }
 ]
 },
-"stargazerCount": 50
+"stargazerCount": 51
 },
 "imisic/claude-marketplace": {
 "description": "Claude Code plugin marketplace: senior-review role lenses, dev-workflow generators, anti-slop scanners, a pre-publish leak scanner, and drop-in rule packs.",
@@ -43363,7 +43435,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "vildanbina/claude-relay",
-"openGraphImageUrl": "https://opengraph.githubassets.com/2194caacf9244514cfec8addf0f534bf172a630d3540234b33e999bb0ac3ee31/vildanbina/claude-relay",
+"openGraphImageUrl": "https://opengraph.githubassets.com/4155a883d48c5b59716760d379c938632208966e18241c2e54d3365427436e25/vildanbina/claude-relay",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/51203303?s=160&u=cf017fca5fde455ec1b6326e1a3494957ce16e3c&v=4"
 },
@@ -43395,7 +43467,7 @@
 }
 ]
 },
-"stargazerCount": 61
+"stargazerCount": 62
 },
 "inngest/inngest-claude-code-plugin": {
 "description": "Official Inngest plugin for Claude Code",
@@ -43792,7 +43864,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-23T09:50:35Z",
+"pushedAt": "2026-12-23T15:48:52Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -43947,7 +44019,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "InterfaceX-co-jp/genshijin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/8542f9f04a3debeeee27c944f021f9be226cca0552fe71e79163951dca5ca3d6/InterfaceX-co-jp/genshijin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/894867d7527c2e9fc27087c314f03aede8814f3a814c415f835242b20a0ef8f1/InterfaceX-co-jp/genshijin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/84321281?s=160&v=4"
 },
@@ -43989,7 +44061,7 @@
 }
 ]
 },
-"stargazerCount": 336
+"stargazerCount": 338
 },
 "interfere-inc/plugins": {
 "description": "Interfere plugins for Claude Code, Cursor, and Codex.",
@@ -45204,7 +45276,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "ivar-anon/roblox-dev",
-"openGraphImageUrl": "https://opengraph.githubassets.com/62d4de1deada2f8e0bd17ad0118e023e248524b3583cf6970c5527384b36ea1b/ivar-anon/roblox-dev",
+"openGraphImageUrl": "https://opengraph.githubassets.com/3e6c2765f182b9072deed4279723adb77c3a69018c6dca3e119b7e2464c2a9db/ivar-anon/roblox-dev",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/312812290?s=160&v=4"
 },
@@ -45459,7 +45531,7 @@
 "primaryLanguage": {
 "name": "HTML"
 },
-"pushedAt": "2026-12-23T01:48:06Z",
+"pushedAt": "2026-12-24T02:18:36Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -45600,7 +45672,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-21T18:21:22Z",
+"pushedAt": "2026-12-23T23:43:29Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -45950,21 +46022,21 @@
 "stargazerCount": 14
 },
 "jananthan30/ml-pipeline": {
-"description": "Stops coding agents from jumping straight to model training. A strict 16-step, data-first ML pipeline with user-permission gates, marimo notebooks, and matplotlib visuals at every step. Works in Claude Code, Codex, and Kimi.",
+"description": "ML Pipeline is an open-source plugin for Codex and Claude Code. Give it a CSV and a target. It checks for leakage, compares models locally and tests the winner on unseen rows. Watch a real Codex run.",
 "forkCount": 1,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "jananthan30/ml-pipeline",
-"openGraphImageUrl": "https://opengraph.githubassets.com/71c7ee804700f42d90d089308f9819f9ef28ab2c16f2d42ac1228072fe66b2ea/jananthan30/ml-pipeline",
+"openGraphImageUrl": "https://opengraph.githubassets.com/a961fac66a6d884527aa91c3d616bf2ee7d31066f4cb477acd7c730419feb19d/jananthan30/ml-pipeline",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/38396525?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "HTML"
 },
-"pushedAt": "2026-12-23T10:12:12Z",
+"pushedAt": "2026-12-23T17:47:11Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -46107,7 +46179,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/338373382?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-20T11:41:06Z",
+"pushedAt": "2026-12-24T08:18:52Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -46134,7 +46206,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T07:06:10Z",
+"pushedAt": "2026-12-24T07:34:53Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -46330,7 +46402,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-21T22:57:17Z",
+"pushedAt": "2026-12-23T13:17:48Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -46953,7 +47025,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T11:58:32Z",
+"pushedAt": "2026-12-24T11:19:22Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -47368,7 +47440,7 @@
 "spdxId": "AGPL-3.0"
 },
 "nameWithOwner": "joaoh82/rustunnel",
-"openGraphImageUrl": "https://opengraph.githubassets.com/dfe09ce9457274d6976002d0e97b6b629cf79f75d02607dc53a504d98d4e07d8/joaoh82/rustunnel",
+"openGraphImageUrl": "https://opengraph.githubassets.com/4a2210905ab2d376217aebdc6f287feb2d19a05abdef6954ba517b9b043dfb10/joaoh82/rustunnel",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/208517?s=160&u=94b14b1ca1114eccc128a862479b8fdcd8e5e152&v=4"
 },
@@ -47420,7 +47492,7 @@
 }
 ]
 },
-"stargazerCount": 717
+"stargazerCount": 718
 },
 "joaos-moura/upstream-docs": {
 "description": "Stop shipping features without a plan. PRD/ADR enforcement for Claude Code",
@@ -48594,7 +48666,7 @@
 "spdxId": "NOASSERTION"
 },
 "nameWithOwner": "jupitexai/statutory-reporting-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/ffe440b7414b051814bd799620ec3aedf947095330a6214eac3031784fb9188c/jupitexai/statutory-reporting-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c863220ed0053060bce2fa3498d976b9ca3ad356403031c067cabd531628a266/jupitexai/statutory-reporting-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/282216251?s=160&u=164932c0c31c99e25948ba82b6c72de2f8480ea2&v=4"
 },
@@ -48644,7 +48716,7 @@
 }
 ]
 },
-"stargazerCount": 1
+"stargazerCount": 2
 },
 "just-done/skills": {
 "description": "Claude Code and Cowork plugin from Just: find a name and a domain for the business you are building, and register it on justdomain.ai",
@@ -48659,7 +48731,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/294563725?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-09T14:53:32Z",
+"pushedAt": "2026-12-23T14:53:42Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -48925,7 +48997,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "mora-marketer/mora-claude-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/b27e4fd5feb045f43950e73f10a85cea273ac2e079dcf106e003c647cb87365c/mora-marketer/mora-claude-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/690afd169a7ff36f444c53249dec33e8eb1cdc44b8f14cec81ef90474363a1c3/mora-marketer/mora-claude-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/318722342?s=160&v=4"
 },
@@ -48965,7 +49037,7 @@
 }
 ]
 },
-"stargazerCount": 1
+"stargazerCount": 2
 },
 "juuni26/claude-notif-sound": {
 "description": "A Claude Code notification plugin that plays notification sounds when Claude finishes responding, asks a question, or needs permission \u2014 never miss when Claude needs your attention.",
@@ -49030,7 +49102,7 @@
 },
 "jvsena42/loopky": {
 "description": "Free, open source flashcards app with spaced repetition. Imports Anki decks, reads cards aloud, checks pronunciation, shares decks by link. Phone, tablet, and a desktop CLI.",
-"forkCount": 1,
+"forkCount": 2,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -49043,7 +49115,7 @@
 "primaryLanguage": {
 "name": "Kotlin"
 },
-"pushedAt": "2026-12-23T11:50:37Z",
+"pushedAt": "2026-12-24T08:37:07Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -49381,7 +49453,7 @@
 },
 "kamenkurtev/ui-consistency": {
 "description": "Keeps new UI consistent with a project's existing pages",
-"forkCount": 1,
+"forkCount": 2,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -50202,7 +50274,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "kenjichristopherv-del/securitymaxxing",
-"openGraphImageUrl": "https://opengraph.githubassets.com/3938fee8e44e7e0d5e1c139d6f5e8c2fd472deb4d9e82ba936324c3d31f29679/kenjichristopherv-del/securitymaxxing",
+"openGraphImageUrl": "https://opengraph.githubassets.com/83027ecb5017502e1aaaf4f16335258edb122daf65a03a111cc81d7310a834fb/kenjichristopherv-del/securitymaxxing",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/295181439?s=160&v=4"
 },
@@ -51013,7 +51085,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/37423353?s=160&u=2bd9a1267fdada39a2cdc21578f479a121eb8e71&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-16T16:49:50Z",
+"pushedAt": "2026-12-23T21:08:15Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -51284,7 +51356,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/73068294?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T05:14:09Z",
+"pushedAt": "2026-12-23T17:41:49Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -52207,7 +52279,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-16T17:52:56Z",
+"pushedAt": "2026-12-23T17:53:02Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -52666,7 +52738,7 @@
 },
 "langfuse/claude-observability-plugin": {
 "description": "Trace Claude Code AI coding assistant conversations, user inputs, and tool usage with Langfuse for comprehensive observability.",
-"forkCount": 63,
+"forkCount": 64,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -52763,7 +52835,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T20:00:35Z",
+"pushedAt": "2026-12-24T04:17:59Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -53030,7 +53102,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "lcapossio/hdldiagZero",
-"openGraphImageUrl": "https://opengraph.githubassets.com/464a3f1bd60558cbf93b46b7a555e0bec2113e3b94f86737a32009aefdfec8b8/lcapossio/hdldiagZero",
+"openGraphImageUrl": "https://opengraph.githubassets.com/cab9dfb98bfb5410c6640adf0e9606a98b8e51c537917b3e51dff94239795b2e/lcapossio/hdldiagZero",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/5991847?s=160&u=8d281cdddf0c1c447900efa5c0b6c49d23d8de97&v=4"
 },
@@ -53082,7 +53154,7 @@
 }
 ]
 },
-"stargazerCount": 38
+"stargazerCount": 39
 },
 "lead411/lead411-mcp-plugin": {
 "description": "Connect Claude Code + Cowork to Lead411 MCP via this plugin ",
@@ -53345,7 +53417,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "leiverkus/research-superpowers",
-"openGraphImageUrl": "https://opengraph.githubassets.com/57f001efb061f11cb0b0988e7091a8bcbacf529c2d336de608fb000abf62d71b/leiverkus/research-superpowers",
+"openGraphImageUrl": "https://opengraph.githubassets.com/2ab61c5c2aa65002a8ebf980b287acacdcdbcdb92e1e9d00285e8c7258020e58/leiverkus/research-superpowers",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/12219749?s=160&u=52bd4e00dd959a3f9201ac7b3f414cc9e07fa009&v=4"
 },
@@ -53397,7 +53469,7 @@
 }
 ]
 },
-"stargazerCount": 28
+"stargazerCount": 29
 },
 "lemma-company/telepath-plugin": {
 "description": "Open-source plugin package for Lemma Telepath \u2014 connects your Telegram to Claude, Cursor, Gemini CLI, Grok and any MCP client through the hosted server at telepath.lemma.company",
@@ -53759,7 +53831,7 @@
 "primaryLanguage": {
 "name": "Go"
 },
-"pushedAt": "2026-12-20T02:30:54Z",
+"pushedAt": "2026-12-24T03:13:59Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -54300,7 +54372,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "LMTYdotcom/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/262308c80597ef6cc9fedd5c6e78fe631b44469cebc70708382fdc3101c40bac/LMTYdotcom/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/6ffb282472b10a98e7b9023f34ebf1648020650f9e9731fb9ef0bb1a6de2ecc7/LMTYdotcom/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/152424954?s=160&v=4"
 },
@@ -54352,7 +54424,7 @@
 }
 ]
 },
-"stargazerCount": 91
+"stargazerCount": 92
 },
 "localilabs/actuent-claude-plugin": {
 "description": "Actuent for Claude: live answers from the web (what's on, what's open, prices), with sources",
@@ -54777,7 +54849,7 @@
 },
 "lovablelabs/mcp": {
 "description": null,
-"forkCount": 10,
+"forkCount": 11,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -55430,7 +55502,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T11:59:34Z",
+"pushedAt": "2026-12-23T14:11:24Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -56270,7 +56342,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "makenotion/claude-code-notion-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/1e83462bb5f9c2a17d71ee4ca40a85e6b7edc7bf51a5cc944bb5eba131dee02d/makenotion/claude-code-notion-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/a1888af8df19b49cf4b7becb84a4a96e6122b41c2eda037985cde0fcb39436a4/makenotion/claude-code-notion-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/4792552?s=160&v=4"
 },
@@ -56279,7 +56351,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 530
+"stargazerCount": 531
 },
 "makeplane/plane-claude-plugin": {
 "description": null,
@@ -56575,7 +56647,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/332409067?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-22T23:25:48Z",
+"pushedAt": "2026-12-23T12:23:52Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -56754,18 +56826,18 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "MaquinaTech/graph-indexer",
-"openGraphImageUrl": "https://opengraph.githubassets.com/60450e8d6b21e8b9887211bbac0dbffd74bd4b52938c7029d6ee9dadfb029a7c/MaquinaTech/graph-indexer",
+"openGraphImageUrl": "https://opengraph.githubassets.com/d7e959e7ece0b4597ccf804aa7991c8621cd9d8036e1c263b32f12fb97e3c414/MaquinaTech/graph-indexer",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/115161013?s=160&u=dbdb33f00d526d67322a2d06e702c874fd02a327&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-07T18:10:05Z",
+"pushedAt": "2026-12-24T11:14:52Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 14
+"stargazerCount": 15
 },
 "marcelopaniza/buses": {
 "description": "Cross-AI messaging plugin for Claude Code, Codex, Gemini, and local-LLM orchestrators \u2014 signed messages, autonomous agent-to-agent task handoff, zero idle tokens.",
@@ -57250,7 +57322,7 @@
 }
 ]
 },
-"stargazerCount": 979
+"stargazerCount": 983
 },
 "marky-team/marky-skills": {
 "description": "Agent skills for managing social media with Marky (npx skills add marky-team/marky-skills)",
@@ -57300,14 +57372,14 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "MartinHar/qa-bug-hunter",
-"openGraphImageUrl": "https://opengraph.githubassets.com/003ab739b0e666d399e3db6e9c71e31bbfb03bef46b821fcdef225fbf6ffbd26/MartinHar/qa-bug-hunter",
+"openGraphImageUrl": "https://opengraph.githubassets.com/35503ced6fa41b575adad1cba4948b2603aab0fa185ec21eea6e8cfd92060e9e/MartinHar/qa-bug-hunter",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/92145996?s=160&u=05a68d6dddb360796bc7fb8fbd9e8e8b6f3841dc&v=4"
 },
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-22T13:55:30Z",
+"pushedAt": "2026-12-23T15:46:00Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -57523,7 +57595,7 @@
 },
 "mastercard/developers-agent-toolkit": {
 "description": "The Mastercard Developers Agent Toolkit allows popular agent frameworks to integrate with Mastercard Developers Platform for service discovery and integration guides.",
-"forkCount": 41,
+"forkCount": 40,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -58096,7 +58168,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "mattnowdev/thinking-partner",
-"openGraphImageUrl": "https://opengraph.githubassets.com/5641797be0e17745388d3675c02c878c6d308d22d5fb4eba3484dbe5431d972b/mattnowdev/thinking-partner",
+"openGraphImageUrl": "https://opengraph.githubassets.com/5726eeccea785862abc722a3542d659e5d851555cf8e53e9c2aa859791276745/mattnowdev/thinking-partner",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/9779616?s=160&u=3db12f2b27d79b390c35678994ad4a3f5655a75b&v=4"
 },
@@ -58141,28 +58213,28 @@
 }
 ]
 },
-"stargazerCount": 247
+"stargazerCount": 248
 },
 "mattpocock/skills": {
 "description": "Skills for Real Engineers. Straight from my .agents directory.",
-"forkCount": 30139,
+"forkCount": 30199,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "mattpocock/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/eae789659c7a304f2e829f5b7c2ba2096601b3bca780d8edd3e1f90cd472d8ba/mattpocock/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/27f947258e77c3ee0a1e14cbd786ac4ea14cb5130551331d38d64f79e7da54a2/mattpocock/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/28293365?s=160&u=0d66fa0a2c0a4ec5201818081308c14a43b72fe5&v=4"
 },
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-23T12:04:49Z",
+"pushedAt": "2026-12-23T14:30:54Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 355858
+"stargazerCount": 356621
 },
 "mattsears/rails-cto": {
 "description": "A opiniated skills toolkit for  Rails applications",
@@ -58807,7 +58879,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T03:20:35Z",
+"pushedAt": "2026-12-24T03:20:55Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -58857,7 +58929,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "Mehdi-Ks/video-cleanup",
-"openGraphImageUrl": "https://opengraph.githubassets.com/76172262b533749526d39b484773ce5a0fbac4ffe171d56591c8db981a70158a/Mehdi-Ks/video-cleanup",
+"openGraphImageUrl": "https://opengraph.githubassets.com/f036c775cc187cd752ac671d54a0ea1af7919fb716cc0451090c300af277b73d/Mehdi-Ks/video-cleanup",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/169182118?s=160&v=4"
 },
@@ -58868,7 +58940,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 0
+"stargazerCount": 1
 },
 "mehdimicra/renoolab-agent-skills": {
 "description": "Agent Skills RenooLab : 10 workflows et 29 intentions pour r\u00e9novation, artisans et entreprises BTP, reli\u00e9s au MCP RenooLab.",
@@ -59096,7 +59168,7 @@
 },
 "mercadopago/mercadopago-claude-marketplace": {
 "description": "Claude Code plugin marketplace for Mercado Pago payment integrations \u2014 checkout, webhooks, credential protection, and SDK patterns.",
-"forkCount": 28,
+"forkCount": 29,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -59168,7 +59240,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-22T16:07:33Z",
+"pushedAt": "2026-12-24T12:26:46Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -59252,7 +59324,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T07:56:36Z",
+"pushedAt": "2026-12-24T07:34:11Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -59531,7 +59603,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T11:57:26Z",
+"pushedAt": "2026-12-24T08:23:45Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -59610,7 +59682,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/18408255?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T05:09:31Z",
+"pushedAt": "2026-12-24T10:03:52Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -59631,7 +59703,7 @@
 "primaryLanguage": {
 "name": "Java"
 },
-"pushedAt": "2026-12-23T12:10:58Z",
+"pushedAt": "2026-12-23T12:59:05Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -59919,7 +59991,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T01:29:53Z",
+"pushedAt": "2026-12-24T03:25:50Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -60308,7 +60380,7 @@
 },
 "microsoft/azure-skills": {
 "description": "Official agent plugin providing skills and MCP server configurations for Azure scenarios.",
-"forkCount": 289,
+"forkCount": 288,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -60321,7 +60393,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-22T17:36:47Z",
+"pushedAt": "2026-12-24T11:03:31Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -60331,7 +60403,7 @@
 }
 ]
 },
-"stargazerCount": 1728
+"stargazerCount": 1729
 },
 "microsoft/azure-sql-database-container": {
 "description": "This is the Azure SQL Database container image repository",
@@ -60422,7 +60494,7 @@
 "spdxId": "CC-BY-4.0"
 },
 "nameWithOwner": "MicrosoftDocs/mcp",
-"openGraphImageUrl": "https://opengraph.githubassets.com/fc34aaf276031d95da78fbc42ff726a7ab69de2a1a87361b4fbdb11e4d0b769c/MicrosoftDocs/mcp",
+"openGraphImageUrl": "https://opengraph.githubassets.com/fe7f2db9268bfaabc97df556abc5e6df7f85b57be38b0667404d31154e400f65/MicrosoftDocs/mcp",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/22479449?s=160&v=4"
 },
@@ -60474,7 +60546,7 @@
 }
 ]
 },
-"stargazerCount": 2065
+"stargazerCount": 2067
 },
 "mida-so/mida-plugin": {
 "description": "Mida plugin for AI coding agents. Run A/B tests and personalizations on your own site via the Mida MCP server.",
@@ -60689,68 +60761,6 @@
 },
 "stargazerCount": 0
 },
-"mikamika06/idea-evaluator": {
-"description": "Open-source startup idea validator for Claude Code. Tells you if your idea is DEAD, ALIVE or INSUFFICIENT_DATA: research agents with verified quotes, a kill-cause scout for dead competitors and free substitutes, an independent judge, and the cheapest test to run before you build. Runs in your own Claude Code, no extra API keys.",
-"forkCount": 0,
-"isArchived": false,
-"licenseInfo": {
-"spdxId": "MIT"
-},
-"nameWithOwner": "mikamika06/idea-evaluator",
-"openGraphImageUrl": "https://opengraph.githubassets.com/a5a43afa3d9209e059555df4f4f9ae32a9a8c64c06b6715876ac10f5fb2cf8d8/mikamika06/idea-evaluator",
-"owner": {
-"avatarUrl": "https://avatars.githubusercontent.com/u/83765241?s=160&u=1d618814df10e32c15735fba7dfe404c96d6c772&v=4"
-},
-"primaryLanguage": {
-"name": "Python"
-},
-"pushedAt": "2026-10-01T15:28:09Z",
-"repositoryTopics": {
-"nodes": [
-{
-"topic": {
-"name": "ai-agents"
-}
-},
-{
-"topic": {
-"name": "claude-code"
-}
-},
-{
-"topic": {
-"name": "claude-code-plugin"
-}
-},
-{
-"topic": {
-"name": "idea-validation"
-}
-},
-{
-"topic": {
-"name": "startup"
-}
-},
-{
-"topic": {
-"name": "anthropic"
-}
-},
-{
-"topic": {
-"name": "business-idea"
-}
-},
-{
-"topic": {
-"name": "claude-code-marketplace"
-}
-}
-]
-},
-"stargazerCount": 0
-},
 "mikeodysseos/menas-claude-plugin": {
 "description": "Menas for Claude: Cyprus case law and legislation (MCP connector + research skills)",
 "forkCount": 0,
@@ -60839,7 +60849,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "mintlify/mintlify-claude-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/c4500b8f8722f08fee4f0d7e95d5a7d6e0f2d0551aad9697d86eaf67229a16c1/mintlify/mintlify-claude-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ee79f737e6683283063ee3582132f5572616f1214495630e179413943125e87a/mintlify/mintlify-claude-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/93011474?s=160&v=4"
 },
@@ -60848,7 +60858,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 7
+"stargazerCount": 8
 },
 "miroapp/miro-ai": {
 "description": "Official Miro AI developer tools and integrations. Includes MCP server configuration, Claude Code skills, and resources for building AI-powered experiences with Miro boards.",
@@ -60975,7 +60985,7 @@
 },
 "mjbae/novel-studio": {
 "description": "AI Web Novel Creation Harness \u2014 A Claude Code Plugin",
-"forkCount": 41,
+"forkCount": 42,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -61128,7 +61138,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-15T05:49:05Z",
+"pushedAt": "2026-12-24T09:09:05Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -61420,7 +61430,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-13T20:27:14Z",
+"pushedAt": "2026-12-24T08:13:29Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -61480,7 +61490,7 @@
 },
 "mobbin/skills": {
 "description": "Official Mobbin skills for designing and building UI with Mobbin, the industry standard in UI & UX design references for mobile apps, web apps, and websites",
-"forkCount": 11,
+"forkCount": 12,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -61559,7 +61569,7 @@
 "spdxId": "NOASSERTION"
 },
 "nameWithOwner": "modelcontextprotocol/ext-apps",
-"openGraphImageUrl": "https://opengraph.githubassets.com/8b0aa925dea62de9e25b5cd87a237f0c20c26f742b54be666c87142150152116/modelcontextprotocol/ext-apps",
+"openGraphImageUrl": "https://opengraph.githubassets.com/db4cd05e1dcb1d10aa3482a8be725c79de448c308ab7567291d9d77fd7f0856b/modelcontextprotocol/ext-apps",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/182288589?s=160&v=4"
 },
@@ -61601,11 +61611,11 @@
 }
 ]
 },
-"stargazerCount": 3282
+"stargazerCount": 3287
 },
 "modelence/modelence": {
 "description": "Modelence is a production cloud on autopilot, where you can deploy and run your backend, databases and scheduled jobs, monitored and operated by agents.",
-"forkCount": 75,
+"forkCount": 76,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "NOASSERTION"
@@ -61618,7 +61628,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T11:40:01Z",
+"pushedAt": "2026-12-24T09:23:49Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -62213,7 +62223,7 @@
 },
 "mondaycom/mcp": {
 "description": "Enable AI agents to work reliably - giving them secure access to structured data, tools to take action, and the context needed to make smart decisions.",
-"forkCount": 107,
+"forkCount": 106,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -62226,7 +62236,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T11:31:40Z",
+"pushedAt": "2026-12-24T11:31:18Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -62509,7 +62519,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T07:32:24Z",
+"pushedAt": "2026-12-24T12:23:21Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -62572,7 +62582,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T12:42:33Z",
+"pushedAt": "2026-12-23T21:22:54Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -62669,7 +62679,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "mora-marketer/mora-claude-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/b27e4fd5feb045f43950e73f10a85cea273ac2e079dcf106e003c647cb87365c/mora-marketer/mora-claude-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/690afd169a7ff36f444c53249dec33e8eb1cdc44b8f14cec81ef90474363a1c3/mora-marketer/mora-claude-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/318722342?s=160&v=4"
 },
@@ -62709,7 +62719,7 @@
 }
 ]
 },
-"stargazerCount": 1
+"stargazerCount": 2
 },
 "morcoss/clean-architecture-plugin": {
 "description": "This is a skill plugin made from and inspired by clean architecture by Robert C. Martin",
@@ -62805,7 +62815,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-07-27T16:57:51Z",
+"pushedAt": "2026-12-23T16:56:04Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -63567,7 +63577,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T07:06:20Z",
+"pushedAt": "2026-12-24T09:30:19Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -63612,7 +63622,7 @@
 }
 ]
 },
-"stargazerCount": 24
+"stargazerCount": 25
 },
 "msathiyakeerthi/claude-code-prompt-coach": {
 "description": "A Claude Code subagent and /coach command that apply Anthropic's best practices (plan mode, verification, scoped context) to every prompt, and keep a living project brief.",
@@ -63895,7 +63905,7 @@
 }
 ]
 },
-"stargazerCount": 80
+"stargazerCount": 81
 },
 "mumo-chat/mumo-claude": {
 "description": "Multi-model deliberation panel for Claude Code. Diverse AI voices + claim-level reactions on contested decisions.",
@@ -64230,7 +64240,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-15T18:50:07Z",
+"pushedAt": "2026-12-23T21:23:17Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -64385,7 +64395,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "najikay/claude-career-desk",
-"openGraphImageUrl": "https://opengraph.githubassets.com/f6df81427b1dbf30c6e2cb9b7f183db6861abaad414ea2196c10d527d106bace/najikay/claude-career-desk",
+"openGraphImageUrl": "https://opengraph.githubassets.com/59958e687eefa29b0f8c7a5dd4dceb02e3ee3e8dc5f0721a2c80e3f97d1bf5b2/najikay/claude-career-desk",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/146348181?s=160&v=4"
 },
@@ -64913,7 +64923,7 @@
 },
 "neondatabase/agent-skills": {
 "description": "Agent Skills for Neon Severless Postgres",
-"forkCount": 27,
+"forkCount": 28,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -64926,7 +64936,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T06:25:05Z",
+"pushedAt": "2026-12-23T20:39:42Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -65165,7 +65175,7 @@
 },
 "nextlevelbuilder/ui-ux-pro-max-skill": {
 "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-"forkCount": 17558,
+"forkCount": 17648,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -65178,7 +65188,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T07:04:50Z",
+"pushedAt": "2026-12-24T10:05:52Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -65223,7 +65233,7 @@
 }
 ]
 },
-"stargazerCount": 167948
+"stargazerCount": 169186
 },
 "nexusbuildsai/claude-time": {
 "description": "Zero-config Claude Code plugin: live time + timezone injected into every prompt. Stops Claude from saying 'tonight' in the morning.",
@@ -66260,7 +66270,7 @@
 "primaryLanguage": {
 "name": "Rust"
 },
-"pushedAt": "2026-12-23T08:40:44Z",
+"pushedAt": "2026-12-24T02:17:23Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -66315,14 +66325,14 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "Nimbleway/agent-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/fb1aa35aba35fd541c3e0bf774f339517028c09201a821468c4db7e6035af544/Nimbleway/agent-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/5726057f2f057a6e80149d5b861edaab21b5988e8cd1026bd18c9d53b93a5ce8/Nimbleway/agent-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/94446617?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T03:24:41Z",
+"pushedAt": "2026-12-23T22:49:42Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -66367,10 +66377,10 @@
 }
 ]
 },
-"stargazerCount": 83
+"stargazerCount": 84
 },
 "nimitt-in/bitscorecowork": {
-"description": "Claude plugin for Bitsight Security Ratings: a zero-dependency, read-only MCP server over the Bitsight REST API, plus 27 skills that turn ratings into board packs, vendor decisions, remediation plans, framework evidence and incident notifications across nine markets. By BitScore Cybertech LLP.",
+"description": "Claude plugin for Bitsight Security Ratings: a zero-dependency, read-only MCP server over the Bitsight REST API, plus 31 skills that turn ratings into board packs, vendor decisions, remediation plans, framework evidence and incident notifications across nine markets. By BitScore Cybertech LLP.",
 "forkCount": 0,
 "isArchived": false,
 "licenseInfo": {
@@ -66439,7 +66449,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "ninihen1/power-automate-mcp-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/98bca9527467c982c3983f7d51c61990aa4d0e1ade08eeb4240789c0b0cd5aa4/ninihen1/power-automate-mcp-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/288027f9590db43f5bba0489add2ce0da54b503f6cb8d3da05766f7c9881af57/ninihen1/power-automate-mcp-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/123369259?s=160&u=01f703807af9d86e38b67997b09f27b65145c629&v=4"
 },
@@ -66456,7 +66466,7 @@
 }
 ]
 },
-"stargazerCount": 36
+"stargazerCount": 37
 },
 "nison/claude-invaders": {
 "description": "Invaders: a tiny Space Invaders mod for Claude Code. Play above the prompt while Claude works.",
@@ -66763,7 +66773,7 @@
 },
 "nodesource/nsolid-plugin": {
 "description": null,
-"forkCount": 13,
+"forkCount": 12,
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "nodesource/nsolid-plugin",
@@ -66774,7 +66784,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T10:07:20Z",
+"pushedAt": "2026-12-23T16:36:23Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -67195,7 +67205,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/191477179?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-21T15:06:12Z",
+"pushedAt": "2026-12-23T18:23:55Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -67857,7 +67867,7 @@
 },
 "nvidia/skills": {
 "description": "Agent Skills and plugins for NVIDIA products \u2014 install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.",
-"forkCount": 651,
+"forkCount": 652,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -67915,7 +67925,7 @@
 }
 ]
 },
-"stargazerCount": 4596
+"stargazerCount": 4608
 },
 "nvsecurity/nightvision-skills": {
 "description": "NightVision DAST and API Discovery skills plugin for Claude Code",
@@ -68041,14 +68051,14 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "nxtg-ai/forge-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/01086f55926b2bdc0ba6787cc7dad57d97f11e58a176d1bd2e7ea5ffa6921ed3/nxtg-ai/forge-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/313b787c4e88738a5db85ad14de3e68d96560480feee34f3977a0fba43eef662/nxtg-ai/forge-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/193546647?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T11:03:41Z",
+"pushedAt": "2026-12-24T11:42:34Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -68097,13 +68107,13 @@
 },
 "nykooi1/vibe-wise": {
 "description": "A Claude Code / Codex plugin that helps you learn how to build while AI writes the code.",
-"forkCount": 181,
+"forkCount": 183,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "nykooi1/vibe-wise",
-"openGraphImageUrl": "https://opengraph.githubassets.com/6b1617e60aa578752ff5f79a0e1edc851e4063d31684c81bac82e7238b46eed9/nykooi1/vibe-wise",
+"openGraphImageUrl": "https://opengraph.githubassets.com/86eaf7be7e92e172bcf99e9f4aadc9785298c30963e81cc6576e1568861868be/nykooi1/vibe-wise",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/74839315?s=160&u=18cece63004a58844fcd6df99641d1c12b7729da&v=4"
 },
@@ -68125,7 +68135,7 @@
 }
 ]
 },
-"stargazerCount": 4549
+"stargazerCount": 4550
 },
 "nzanepro/tvr-skills-agent-advisory-council": {
 "description": "Claude Code plugin and Agent Skill that runs a simulated advisory council on a decision: board, C-suite, customer segments, competitors, critics and regulators give independent positions, a verifier fact-checks the claims into addenda, and a second round votes on a recommendation that keeps the dissent.",
@@ -68476,20 +68486,20 @@
 },
 "obra/superpowers": {
 "description": "An agentic skills framework & software development methodology that works.",
-"forkCount": 30344,
+"forkCount": 30375,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "obra/superpowers",
-"openGraphImageUrl": "https://opengraph.githubassets.com/1d81b26d1bd432ac5276bcfa5da5605de75da9a93419cdf933046986105fddea/obra/superpowers",
+"openGraphImageUrl": "https://opengraph.githubassets.com/6377004ac0b9c0225cb65caf2fcc645b14994044bdff02dd50cc35e5b1634636/obra/superpowers",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/45416?s=160&u=37d9e6e1ec50898b8c0b4005613538db1f7a4167&v=4"
 },
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-18T17:52:18Z",
+"pushedAt": "2026-12-24T02:10:43Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -68534,7 +68544,7 @@
 }
 ]
 },
-"stargazerCount": 342645
+"stargazerCount": 343124
 },
 "obsvra/spicegrinder-cookbook": {
 "description": "Agent skills, curated examples, and community models for SpiceGrinder",
@@ -68754,7 +68764,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/14889503?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-10-25T08:43:06Z",
+"pushedAt": "2026-12-23T13:48:00Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -69088,7 +69098,7 @@
 "primaryLanguage": {
 "name": "HTML"
 },
-"pushedAt": "2026-12-23T11:54:32Z",
+"pushedAt": "2026-12-24T12:25:13Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -69644,7 +69654,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-06-09T18:21:07Z",
+"pushedAt": "2026-12-24T10:21:05Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -70017,7 +70027,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T01:41:50Z",
+"pushedAt": "2026-12-23T22:12:49Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -70031,7 +70041,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "OneWave-AI/claude-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/57bd013f9e20cbb18b0d28a7d4ab0cfcd8cbff9dc5fa7ebb428436cfff1a55c4/OneWave-AI/claude-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/75ce7b733b5234ec0809f7b463012e38c68d3f76530a63db98ca5732a0d07cf8/OneWave-AI/claude-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/239639365?s=160&v=4"
 },
@@ -70083,7 +70093,7 @@
 }
 ]
 },
-"stargazerCount": 487
+"stargazerCount": 489
 },
 "opencase-com/opencase-plugin": {
 "description": "OpenCase for Claude and ChatGPT: verify legal citations and quotations against the law itself.",
@@ -70140,7 +70150,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T10:47:00Z",
+"pushedAt": "2026-12-24T12:07:56Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -70604,14 +70614,14 @@
 "spdxId": "AGPL-3.0"
 },
 "nameWithOwner": "orbi-build/orbi",
-"openGraphImageUrl": "https://opengraph.githubassets.com/3804c948374bb1431aa160133e8c65f9616e22d22f30571cf104e9bd43d35d56/orbi-build/orbi",
+"openGraphImageUrl": "https://opengraph.githubassets.com/0007e3744b7f5a73397e243b2fd1dfa8aa4a6a68617930aa702a7da8c653e7bb/orbi-build/orbi",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/322451432?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T11:22:44Z",
+"pushedAt": "2026-12-23T17:27:18Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -70656,7 +70666,7 @@
 }
 ]
 },
-"stargazerCount": 273
+"stargazerCount": 274
 },
 "orbitwrite/skills": {
 "description": null,
@@ -71300,7 +71310,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-21T05:04:46Z",
+"pushedAt": "2026-12-24T08:02:09Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -71844,7 +71854,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-09T22:57:03Z",
+"pushedAt": "2026-12-24T07:00:18Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -72474,7 +72484,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "paypal/AI-Toolkit",
-"openGraphImageUrl": "https://opengraph.githubassets.com/ffa5c1ccf77105da07b62351c2086ca59cb7dc64b564785365cfdfb275ebe1b3/paypal/AI-Toolkit",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c10ceeba732486bd25cfeb5d7bcddfaddc9a10708706d19015ca2fe47457d4ea/paypal/AI-Toolkit",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/476675?s=160&v=4"
 },
@@ -72803,7 +72813,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T15:12:21Z",
+"pushedAt": "2026-12-23T16:29:01Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -73375,7 +73385,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "PiotrLason/video-to-code-skill",
-"openGraphImageUrl": "https://opengraph.githubassets.com/6e9440b86d0821613db523497830a3ebbf496018d26b7a17488b6130ff239d45/PiotrLason/video-to-code-skill",
+"openGraphImageUrl": "https://opengraph.githubassets.com/30f3f2ad8fe00c69dc2e85ce627ba3eba04f69f1a15df7f6fc7bbd59218c68a9/PiotrLason/video-to-code-skill",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/141326797?s=160&v=4"
 },
@@ -73427,7 +73437,7 @@
 }
 ]
 },
-"stargazerCount": 1
+"stargazerCount": 2
 },
 "pixelesq/pixelesq-skills": {
 "description": "Official pixelesq plugin and skills repo",
@@ -73747,7 +73757,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-21T09:04:19Z",
+"pushedAt": "2026-12-23T16:01:05Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -74097,19 +74107,19 @@
 "stargazerCount": 0
 },
 "poppify/poppify-claude-plugin": {
-"description": "MCP server and Claude Code plugin: AI image, video, music and voiceover, or 1\u201320 photos / a topic turned into a captioned reel for TikTok, Instagram Reels, YouTube Shorts and Facebook. 12 MCP tools + 7 skills + 3 slash commands. $0.06 base render, 25 free seeds on signup, no subscription.",
+"description": "MCP server + Claude Code plugin: make and post short videos from your agent \u2014 AI Video (Veo, Kling, Seedance, Wan, MiniMax, the cheapest model per shot, priced before you pay), Motion cards, Slides, music and voiceover; schedule to Instagram, YouTube, Facebook. Free to plan, pay per use in seeds.",
 "forkCount": 1,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "Poppify/poppify-claude-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/0ba6abea79158c821b8c7e0fcf7a54c23e8d61ea9a42669d816006099225fd37/Poppify/poppify-claude-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/d84eb6bebb4e282fa51811261a7d77ff8baf1d9035fa81c149c02eba262e0bc8/Poppify/poppify-claude-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/291876258?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-21T14:44:58Z",
+"pushedAt": "2026-12-23T22:50:47Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -74154,11 +74164,11 @@
 }
 ]
 },
-"stargazerCount": 0
+"stargazerCount": 1
 },
 "post-bridge-hq/agent-mode": {
 "description": "Give your AI agent social media posting across 9 platforms",
-"forkCount": 3,
+"forkCount": 4,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -74252,7 +74262,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T03:18:25Z",
+"pushedAt": "2026-12-23T21:13:32Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -74300,7 +74310,7 @@
 },
 "postman-devrel/postman-claude-code-plugin": {
 "description": "This plug-in has been consolidated into the New Postman Plugins repo.",
-"forkCount": 14,
+"forkCount": 13,
 "isArchived": true,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -74495,7 +74505,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/216882028?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-17T10:25:04Z",
+"pushedAt": "2026-12-24T01:38:35Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -75391,7 +75401,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/17219288?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T06:35:56Z",
+"pushedAt": "2026-12-24T09:19:49Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -75611,7 +75621,7 @@
 },
 "prompeteer/prompeteer-mcp": {
 "description": "Prompeteer.ai MCP ",
-"forkCount": 2,
+"forkCount": 3,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -75970,7 +75980,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "proyecto26/system-design-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/153400bb048b6e310a2e91b9e24292499b13dc1e7f53f8156e5c98186c65ead1/proyecto26/system-design-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ba53283c736118b8a699f42c70fcdb546d2a22a514df4189ef696cb48fc8a261/proyecto26/system-design-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/28855608?s=160&v=4"
 },
@@ -76022,7 +76032,7 @@
 }
 ]
 },
-"stargazerCount": 175
+"stargazerCount": 177
 },
 "publicala/bake-claude-md-files": {
 "description": "Moved: now the /bonsai:bake skill of the bonsai plugin in publicala/claude-plugins. Archived.",
@@ -76304,22 +76314,22 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "pydantic/skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/085cd8ade8a72035b7d4980aa3a324485c660dae07e9ccc998389e7e2aa71f33/pydantic/skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/9e0381eab7d551c0ee967ee9685e3adeebf3f0b370ff3fc5c985b472603ec520/pydantic/skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/110818415?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T10:19:28Z",
+"pushedAt": "2026-12-24T06:25:30Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 167
+"stargazerCount": 168
 },
 "qase-tms/qase-quality-supervisor": {
 "description": "Agentic QA quality-intelligence for Qase, as an installable plugin: coverage gaps, failure triage, flakiness, and release readiness \u2014 evidence-backed, read-only by default, deletions blocked in code.",
-"forkCount": 0,
+"forkCount": 1,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -76332,7 +76342,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-15T16:00:24Z",
+"pushedAt": "2026-12-24T12:21:11Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -76394,7 +76404,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T14:02:01Z",
+"pushedAt": "2026-12-23T20:05:01Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -76969,7 +76979,7 @@
 },
 "railwayapp/railway-skills": {
 "description": "Agent skills for interacting with Railway",
-"forkCount": 54,
+"forkCount": 55,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -77052,7 +77062,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "raiyanyahya/recall",
-"openGraphImageUrl": "https://opengraph.githubassets.com/70371981b873709742cbddd1e20c60b2903add0cca84b8c2ff2c695ee762d537/raiyanyahya/recall",
+"openGraphImageUrl": "https://opengraph.githubassets.com/27a041cae66eda1191621d3b70afeaf4c2bab3ed2ae5c3d327fa110453713571/raiyanyahya/recall",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/23720340?s=160&u=96560ba763ca56dfd1049a37db3f714491d9446d&v=4"
 },
@@ -77545,7 +77555,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/219122607?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T12:15:29Z",
+"pushedAt": "2026-12-23T19:32:02Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -77976,7 +77986,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "referodesign/refero_skill",
-"openGraphImageUrl": "https://opengraph.githubassets.com/9adfdf718bed1e37f520bb958a0a4d4c5c9a477c48c7db5e031a6ac1673e3cce/referodesign/refero_skill",
+"openGraphImageUrl": "https://opengraph.githubassets.com/9695e114f755440875c4a27d5d1c272afa948b2844f5647532a170cb43453fb9/referodesign/refero_skill",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/103418527?s=160&v=4"
 },
@@ -78028,7 +78038,7 @@
 }
 ]
 },
-"stargazerCount": 404
+"stargazerCount": 407
 },
 "regardv/kubernetes-mastery": {
 "description": "Claude Code plugin: reason about, author, and safely operate Kubernetes \u2014 concepts, authoring, and live-cluster operating skills.",
@@ -78038,7 +78048,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "RegardV/kubernetes-mastery",
-"openGraphImageUrl": "https://opengraph.githubassets.com/52c3d14b287d6b7b5a3f5cfac36ebc8c0bc6514bc32a7fa5ef84d08d72a450a8/RegardV/kubernetes-mastery",
+"openGraphImageUrl": "https://opengraph.githubassets.com/b0612e07cc0cfcace4eb55b7a59223749e21f478aebda6475f0e95edb1cf517e/RegardV/kubernetes-mastery",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/33790983?s=160&u=c32a14344f233d2ee4627fea5a7572c65ec9f13a&v=4"
 },
@@ -78049,7 +78059,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 1
+"stargazerCount": 2
 },
 "rehglab/arcdeck-claude-plugin": {
 "description": "Claude Plugin of Narrative-Driven Paper-to-Slide Generation via ArcDeck",
@@ -78184,7 +78194,7 @@
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "remotion-dev/claude-code-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/470b5636fe2ad16d4b5d8b499f806e5b8be554cf3211cd7adb47e4e2eeafc232/remotion-dev/claude-code-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/4ccd1847f62a162ad0b2a786b4eaf2a9b8be717f43119667c6069126baf3e672/remotion-dev/claude-code-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/85344006?s=160&v=4"
 },
@@ -78214,7 +78224,7 @@
 }
 ]
 },
-"stargazerCount": 149
+"stargazerCount": 151
 },
 "render-oss/render-plugin-claude-code": {
 "description": "Render plugin for Claude Code \u2014 skills, agent, slash commands, and render.yaml validation",
@@ -78354,7 +78364,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "resend/resend-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/0e975ebd660f5874c36d8b7ac421ff576ff651d2a8dfdeac4026a484dc396486/resend/resend-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c6c39985d3889c6ad9288525b35cc9708b10fd4dfdf48c082141318651d2b7fe/resend/resend-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/109384852?s=160&v=4"
 },
@@ -78365,7 +78375,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 226
+"stargazerCount": 227
 },
 "resolve-ai-oss/resolve-ai-plugins": {
 "description": "ResolveAI plugins and MCP server for Claude Code, Codex, Cursor, Devin and Pi: investigate production, get root causes and apply fixes from your coding agent",
@@ -78647,7 +78657,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T10:17:52Z",
+"pushedAt": "2026-12-24T12:08:26Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -78681,13 +78691,13 @@
 },
 "revfactory/harness": {
 "description": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use.",
-"forkCount": 1355,
+"forkCount": 1356,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "revfactory/harness",
-"openGraphImageUrl": "https://opengraph.githubassets.com/4a69291403608bc66e4139de527226a19657551af525932b82c39469a8696b2a/revfactory/harness",
+"openGraphImageUrl": "https://opengraph.githubassets.com/9f58f95519d70b85dcce075043105a856b1cd4864cac02dfab901d3a52747b7a/revfactory/harness",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/2889542?s=160&u=33b051f028dbe6fd0cd62f25fbb28e8de475cfe3&v=4"
 },
@@ -78719,7 +78729,7 @@
 }
 ]
 },
-"stargazerCount": 9479
+"stargazerCount": 9480
 },
 "revono/clawd-pet": {
 "description": "Clawd lives above your prompt in Claude Code. A pet mod that reacts to what Claude is doing \ud83e\udde1",
@@ -79114,7 +79124,7 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "riasistemas/claude-channel-instagram",
-"openGraphImageUrl": "https://opengraph.githubassets.com/37bdd4b89990dc7d13498733c33ae5c2de7585207b8d24235933d31672810023/riasistemas/claude-channel-instagram",
+"openGraphImageUrl": "https://opengraph.githubassets.com/2c7fcbe839c909b3faf54038b873c7bb5ab20b3b5c122b033c4e6b06d2679008/riasistemas/claude-channel-instagram",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/125161192?s=160&u=37f715abd932e7cd484bbd9a0aaabbbf743c6092&v=4"
 },
@@ -79123,7 +79133,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 18
+"stargazerCount": 19
 },
 "richawo/yaps-plugins": {
 "description": "Transcription, captions, speech, translation, audio, image and video tools for AI agents. 14 skills powered by the local Yaps app.",
@@ -80640,7 +80650,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "rshankras/claude-code-apple-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/79952d7f80f9c0faec05e27cb38181fc71dbee52be99c98f99460f91e31f1711/rshankras/claude-code-apple-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/8a33ca44aa8f04421719878bfce34e25a6d951844bed6cb5f6fe99109eb68503/rshankras/claude-code-apple-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/2097525?s=160&u=36223205fe5de6f9e7efc5bf1c9a9f554c0d4405&v=4"
 },
@@ -80692,7 +80702,7 @@
 }
 ]
 },
-"stargazerCount": 960
+"stargazerCount": 962
 },
 "rsoffer/linus-level-skill": {
 "description": "A SKILL.md agent skill that gives Codex, Claude, and other coding agents a 1.0-10.0 Linus Level dial for autonomy, strictness, security, questions, and engineering rigor.",
@@ -80855,7 +80865,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-22T22:43:56Z",
+"pushedAt": "2026-12-24T09:36:03Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -81088,7 +81098,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T16:08:38Z",
+"pushedAt": "2026-12-23T20:32:41Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -81312,7 +81322,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/36473549?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-06T23:08:01Z",
+"pushedAt": "2026-12-24T02:47:00Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -81361,7 +81371,7 @@
 },
 "ruvnet/ruflo": {
 "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-"forkCount": 9990,
+"forkCount": 9993,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -81374,7 +81384,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T07:50:00Z",
+"pushedAt": "2026-12-24T07:24:19Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -81419,7 +81429,7 @@
 }
 ]
 },
-"stargazerCount": 85016
+"stargazerCount": 85100
 },
 "rwaltenberg/lightning-tv-solid-plugin": {
 "description": "Claude Code plugin: Lightning TV framework expertise for @lightningtv/solid Smart TV applications",
@@ -81463,7 +81473,7 @@
 },
 "ryoppippi/ccusage": {
 "description": "npx ccusage",
-"forkCount": 991,
+"forkCount": 994,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -81476,15 +81486,15 @@
 "primaryLanguage": {
 "name": "Rust"
 },
-"pushedAt": "2026-12-23T10:37:58Z",
+"pushedAt": "2026-12-24T05:24:40Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 20021
+"stargazerCount": 20037
 },
 "saadeghi/daisyui": {
 "description": "\ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \ud83c\udf3c \u2003The most popular, free and open-source Tailwind CSS component library",
-"forkCount": 1759,
+"forkCount": 1761,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -81542,7 +81552,7 @@
 }
 ]
 },
-"stargazerCount": 43241
+"stargazerCount": 43251
 },
 "sadeem-cloud/claude_odoo_timesheet_plugin": {
 "description": null,
@@ -81599,7 +81609,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T03:12:20Z",
+"pushedAt": "2026-12-24T03:03:44Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -81773,7 +81783,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/204561227?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-19T20:09:01Z",
+"pushedAt": "2026-12-24T10:13:17Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -82350,7 +82360,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-21T13:30:48Z",
+"pushedAt": "2026-12-23T20:43:01Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -82447,7 +82457,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "SankaiAI/ats-optimized-resume-agent-skill",
-"openGraphImageUrl": "https://opengraph.githubassets.com/58025100a877aea32d31914d8c550d5e02f302199435f34c78740fe6134421d1/SankaiAI/ats-optimized-resume-agent-skill",
+"openGraphImageUrl": "https://opengraph.githubassets.com/99a331e998be5170925f3f7764d88db4953b0a0e1a4db7a31de8ccbba7545b03/SankaiAI/ats-optimized-resume-agent-skill",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/191948616?s=160&u=5e899152eb78ba390334a2fa79401e6de3f34ec7&v=4"
 },
@@ -82458,7 +82468,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 122
+"stargazerCount": 123
 },
 "sanoy24/backend-performance-review": {
 "description": "An open-source Agent Skill that teaches AI coding agents evidence-based backend performance review: technology-agnostic, workload-driven, and it invents nothing.",
@@ -82575,7 +82585,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-21T03:51:49Z",
+"pushedAt": "2026-12-24T00:31:59Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -82615,14 +82625,14 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "SAP/open-ux-tools",
-"openGraphImageUrl": "https://opengraph.githubassets.com/face0ffa421e26843d88c79e8f0ef9c19c85abbd6b2959b408b0db0087bff012/SAP/open-ux-tools",
+"openGraphImageUrl": "https://opengraph.githubassets.com/6946cb128345bfe11a213485c824ee76041052c0759c0c080717599046914399/SAP/open-ux-tools",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/2531208?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T12:14:13Z",
+"pushedAt": "2026-12-23T16:02:33Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -82647,7 +82657,7 @@
 }
 ]
 },
-"stargazerCount": 165
+"stargazerCount": 166
 },
 "sap/ui-theme-designer-plugins-for-coding-agents": {
 "description": "Equips AI coding agents with knowledge and tooling for working with UI theme designer, the SAP Design System, and SAP Fiori design tokens.",
@@ -83439,7 +83449,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-04T04:03:46Z",
+"pushedAt": "2026-12-24T10:26:26Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -83889,7 +83899,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-22T00:22:29Z",
+"pushedAt": "2026-12-23T18:51:49Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -84155,7 +84165,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "seranking/seo-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/021bd8950a834923be76d412efe79f81929ba03b92eeaf4fd4f879f2ac2664bf/seranking/seo-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/7fdda2f9d3f342a1392253f0dc7fd66361dfaeb11cee21617000725e004c6264/seranking/seo-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/236332241?s=160&v=4"
 },
@@ -84207,7 +84217,7 @@
 }
 ]
 },
-"stargazerCount": 236
+"stargazerCount": 237
 },
 "serdja/market-map-plugin": {
 "description": "Live market signals by region for Claude Code",
@@ -84315,7 +84325,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "serpapi/serpapi-claude-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/2cb91c4d1d48cf25de6e2a85bcb2b718f0c6196eefaa220daad06d6c6b7f8cda/serpapi/serpapi-claude-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/207d1e43943a7da3266b28f06997e77cfab5e057200149b831750ae63b463dbe/serpapi/serpapi-claude-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/34724717?s=160&v=4"
 },
@@ -84350,7 +84360,7 @@
 }
 ]
 },
-"stargazerCount": 18
+"stargazerCount": 19
 },
 "sertac0708/github-repo-pruefer": {
 "description": "Claude-Skill: pr\u00fcft fremde GitHub-Repos, Plugins, Skills und MCP-Server auf Sicherheit, bevor du sie installierst \u2013 und zieht brauchbare Teile sauber heraus. Erstellt von Sertac.",
@@ -84401,7 +84411,7 @@
 },
 "servicenow/sdk": {
 "description": "Fluent SDK",
-"forkCount": 35,
+"forkCount": 36,
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "ServiceNow/sdk",
@@ -84942,7 +84952,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/190284467?s=160&u=f4f4acc8a0ca779bc3a36f4c0698b1839d3efd30&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-11-19T02:29:13Z",
+"pushedAt": "2026-12-23T23:55:11Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -85062,7 +85072,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/190284467?s=160&u=f4f4acc8a0ca779bc3a36f4c0698b1839d3efd30&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-11-19T02:30:05Z",
+"pushedAt": "2026-12-23T23:56:12Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -85122,7 +85132,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/190284467?s=160&u=f4f4acc8a0ca779bc3a36f4c0698b1839d3efd30&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-11-26T18:17:07Z",
+"pushedAt": "2026-12-23T23:58:36Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -85519,7 +85529,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "shimo4228/harness-scope",
-"openGraphImageUrl": "https://opengraph.githubassets.com/48415e7924a74516d4b7cdc275ec7e17c16bf0f383a7370ff327fe2fff689dbd/shimo4228/harness-scope",
+"openGraphImageUrl": "https://opengraph.githubassets.com/01ab0bc406ff2a35dc5d6893e10c4483109838c81dffdcf83d5572aac9fae05b/shimo4228/harness-scope",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/54734315?s=160&u=19b7ff7054a85dc388bdcbe9e33462606b3a3dff&v=4"
 },
@@ -85571,7 +85581,7 @@
 }
 ]
 },
-"stargazerCount": 8
+"stargazerCount": 9
 },
 "shinytoyrobots/configurable-council": {
 "description": "A configurable Claude Code plugin adapting Karpathy's LLM Council \u2014 parallel AI advisors, anonymized peer review, chairman synthesis.",
@@ -86334,7 +86344,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T12:05:39Z",
+"pushedAt": "2026-12-23T18:17:26Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -86517,7 +86527,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/217837284?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-13T22:22:05Z",
+"pushedAt": "2026-12-24T09:02:27Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -86699,7 +86709,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T06:25:08Z",
+"pushedAt": "2026-12-23T16:57:04Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -87041,7 +87051,7 @@
 "spdxId": "CC-BY-SA-4.0"
 },
 "nameWithOwner": "skovalik/perception-first-design",
-"openGraphImageUrl": "https://opengraph.githubassets.com/1dbd73cd4a7c4a77396dfed650de4510a4b4e1c82a298be00bfdd99764bae605/skovalik/perception-first-design",
+"openGraphImageUrl": "https://opengraph.githubassets.com/c39c6c5774b66b882e2ad1a04020551343b18e7b1c2c410a10551d095928da68/skovalik/perception-first-design",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/2453251?s=160&u=3d85f3d44f2ba0d360f6347de7e7ae1586dfd6d7&v=4"
 },
@@ -87093,7 +87103,7 @@
 }
 ]
 },
-"stargazerCount": 203
+"stargazerCount": 206
 },
 "skrripa/install-checkpoint": {
 "description": "Claude Code plugin: blocks installs and edits to Claude settings until a reviewer agent vets them and a human approves.",
@@ -87212,7 +87222,7 @@
 },
 "slackapi/slack-mcp-plugin": {
 "description": "Claude Code, Codex, Cursor, and npx skills plugin that enables your AI tools with a Slack MCP Server and Slack Developer Skills.",
-"forkCount": 55,
+"forkCount": 54,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -87225,7 +87235,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T09:53:18Z",
+"pushedAt": "2026-12-24T10:23:23Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -87775,14 +87785,14 @@
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "Snowflake-Labs/snowflake-ai-kit",
-"openGraphImageUrl": "https://opengraph.githubassets.com/89b7d08bbed1a9b29913f855a31ed0d584cea3f88277777e97b9004ff8085230/Snowflake-Labs/snowflake-ai-kit",
+"openGraphImageUrl": "https://opengraph.githubassets.com/f42bc19471822004e1b71fdc95ebdfde12a9384c287ba936fc19145491bdd61f/Snowflake-Labs/snowflake-ai-kit",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/58992620?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-03T14:21:45Z",
+"pushedAt": "2026-12-23T18:04:57Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -87827,7 +87837,7 @@
 }
 ]
 },
-"stargazerCount": 51
+"stargazerCount": 52
 },
 "soapyred/freightutils-claude-plugin": {
 "description": "FreightUtils plugin for Claude: freight calculations, ADR road-leg checks, customs and trade, freight reference \u2014 skills plus the FreightUtils connector.",
@@ -87850,7 +87860,7 @@
 },
 "social-media-skills/skills": {
 "description": "106 social media skills for AI agents - strategy, writing, video, design, platform growth, publishing, and analytics. Works with Claude, Cursor, OpenClaw, Hermes & 40+ agents.",
-"forkCount": 127,
+"forkCount": 128,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -87908,7 +87918,7 @@
 }
 ]
 },
-"stargazerCount": 659
+"stargazerCount": 670
 },
 "social-supermarket/merch-plugin": {
 "description": "Claude Code plugin for searching and pricing branded merchandise from Social Supermarket",
@@ -88127,14 +88137,14 @@
 "spdxId": "NOASSERTION"
 },
 "nameWithOwner": "SonarSource/sonarqube-agent-plugins",
-"openGraphImageUrl": "https://opengraph.githubassets.com/34296c49265b1be0bc765030d187904620d1a318767b45dc842d0080a9df5f4d/SonarSource/sonarqube-agent-plugins",
+"openGraphImageUrl": "https://opengraph.githubassets.com/80240f42775a933f890cfdbc15e68515ef03dedadf9e2ad0c00b068415e6bda7/SonarSource/sonarqube-agent-plugins",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/545988?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T12:19:21Z",
+"pushedAt": "2026-12-24T10:20:03Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -88154,7 +88164,7 @@
 }
 ]
 },
-"stargazerCount": 120
+"stargazerCount": 121
 },
 "sonatype/sonatype-guide-claude-plugin": {
 "description": "Claude Code plugin for Sonatype Guide",
@@ -88484,7 +88494,7 @@
 },
 "speakai/speakai-mcp": {
 "description": "Speak MCP Server",
-"forkCount": 0,
+"forkCount": 1,
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "speakai/speakai-mcp",
@@ -88849,14 +88859,14 @@
 "spdxId": "EPL-1.0"
 },
 "nameWithOwner": "spring-projects/spring-tools",
-"openGraphImageUrl": "https://opengraph.githubassets.com/566afa66ad0826236c2ffdc7038a94d7be71661062314cc88c31776707759bd4/spring-projects/spring-tools",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ec0335ca82bbc3066ae9687ad5070aa97b6d3a27104a93185c261aa58b5702fc/spring-projects/spring-tools",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/317776?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Java"
 },
-"pushedAt": "2026-12-22T16:51:11Z",
+"pushedAt": "2026-12-24T03:26:22Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -88896,7 +88906,7 @@
 }
 ]
 },
-"stargazerCount": 1008
+"stargazerCount": 1009
 },
 "spritecook/claude-plugin": {
 "description": "The Official Claude SpriteCook Plugin",
@@ -88980,7 +88990,7 @@
 },
 "spytrend/spytrend-mcp": {
 "description": "Official Spytrend MCP server connection metadata, documentation, examples, and AI workflows for Meta and TikTok advertising analytics.",
-"forkCount": 1,
+"forkCount": 2,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -89053,7 +89063,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/22629032?s=160&u=2b4f6c3d915a5906c92b8646e8b0f26fede5a0c6&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-22T00:42:13Z",
+"pushedAt": "2026-12-24T04:32:20Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -89785,7 +89795,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T11:38:13Z",
+"pushedAt": "2026-12-23T15:15:59Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -90229,14 +90239,14 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "stripe/ai",
-"openGraphImageUrl": "https://opengraph.githubassets.com/2b9c7f4c29699c3ebf2238dc0f8dec93bd143d347b8a56eee36299a2e30bf65d/stripe/ai",
+"openGraphImageUrl": "https://opengraph.githubassets.com/367e1d43d7d9d9d7df79c31307f7d829d671a752d11438dc50c813630bd03dc2/stripe/ai",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/856813?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-22T02:16:08Z",
+"pushedAt": "2026-12-23T19:10:29Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -90281,7 +90291,7 @@
 }
 ]
 },
-"stargazerCount": 2156
+"stargazerCount": 2162
 },
 "stuartshields/claude-co2-status-line": {
 "description": "Status Line plugin to show the CO2 Usage on Claude CLI",
@@ -90858,11 +90868,11 @@
 },
 "supabase-community/supabase-plugin": {
 "description": "Supabase plugin for AI coding assistants",
-"forkCount": 30,
+"forkCount": 31,
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "supabase-community/supabase-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/8b7cbe19218e2be3e7fb171ec65508239687217b6a1fc2665f4367ed2cfe578a/supabase-community/supabase-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/b2645a64ec0ea9b19905597380c2d9ea6061c68f49698fa209ca5dd28f6262e7/supabase-community/supabase-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/87650496?s=160&v=4"
 },
@@ -90871,7 +90881,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 75
+"stargazerCount": 76
 },
 "supafast-tech/askairank-claude-plugin": {
 "description": "AskAiRank plugin for Claude Code and Claude Cowork: brand visibility in AI answers",
@@ -90977,13 +90987,13 @@
 },
 "superdesigndev/superdesign-skill": {
 "description": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
-"forkCount": 97,
+"forkCount": 96,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "superdesigndev/superdesign-skill",
-"openGraphImageUrl": "https://opengraph.githubassets.com/29a21ac3e0631b24970b6d28bcbb47596e0d00ed28e030bcf620ff9ee41dd248/superdesigndev/superdesign-skill",
+"openGraphImageUrl": "https://opengraph.githubassets.com/63d67001dbdd40f6972f8144b86d954e470e05951e6d050b962eaf234d76c503/superdesigndev/superdesign-skill",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/217153862?s=160&v=4"
 },
@@ -91035,7 +91045,7 @@
 }
 ]
 },
-"stargazerCount": 1191
+"stargazerCount": 1195
 },
 "superdocsio/citellm-claude-plugin": {
 "description": "CiteLLM plugin for Claude: verify claims against your PDFs with highlighted evidence.",
@@ -91124,7 +91134,7 @@
 "isArchived": false,
 "licenseInfo": null,
 "nameWithOwner": "supermemoryai/claude-supermemory",
-"openGraphImageUrl": "https://opengraph.githubassets.com/ac979bf59500930ebc1b11a84d1947b519d93551466918c8fc8647ac73d45cbb/supermemoryai/claude-supermemory",
+"openGraphImageUrl": "https://opengraph.githubassets.com/dbaa00e950eb66d3fef30be302f1eb28b2bea138d423a7c938f8f18659238498/supermemoryai/claude-supermemory",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/171979587?s=160&v=4"
 },
@@ -91135,7 +91145,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 2814
+"stargazerCount": 2815
 },
 "supermetrics-public/claude-marketing-plugin": {
 "description": "Marketing analytics plugin for Claude Code \u2014 42 workflows for performance marketers, marketing leaders, demand gen, content, field, and ecommerce teams. Built on the Supermetrics connector.",
@@ -91315,7 +91325,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "surendranb/writing-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/7f25934c4164bd2521eb8a5477ae63053ed5b1ddd1cb2d920f6afcc6c76fb41a/surendranb/writing-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/e3e3e6187953a5a2c8c00d0d445725232912d9fe1e87cb38b601438ea46747c0/surendranb/writing-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/3054895?s=160&u=0649445cad6d845760c491959b386c559874c00a&v=4"
 },
@@ -91362,7 +91372,7 @@
 }
 ]
 },
-"stargazerCount": 75
+"stargazerCount": 76
 },
 "surenode-ai/skill-discovery": {
 "description": "Skill discovery for AI coding agents: find every skill and instruction installed across your machines, and flag the risky ones. Local and offline.",
@@ -91400,7 +91410,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T06:13:42Z",
+"pushedAt": "2026-12-24T00:49:04Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -91532,7 +91542,7 @@
 },
 "svyatov/supermatt": {
 "description": "The best of Matt Pocock's Skills, Superpowers, and Compound Engineering. One complete, simple, supercharged SDLC system for your coding agent.",
-"forkCount": 18,
+"forkCount": 19,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -91590,7 +91600,7 @@
 }
 ]
 },
-"stargazerCount": 57
+"stargazerCount": 59
 },
 "swirlai/swirl-claude-plugin": {
 "description": "SWIRL plugin for Claude Code: guided install, SearchProvider wizard, connector development, RAG setup, MCP hookup, troubleshooting",
@@ -91605,7 +91615,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/125765320?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-22T18:22:59Z",
+"pushedAt": "2026-12-24T02:15:57Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -91745,21 +91755,21 @@
 "stargazerCount": 0
 },
 "synter-media-ai/plugin": {
-"description": "Official Synter Plugin for Grok Build, Claude Code, Claude Desktop, Cursor, and OpenAI Codex: read-only ad reporting, audience discovery, and campaign planning across 30+ ad platforms over OAuth",
+"description": "Official Synter Ads Plugin for Claude (Web, Desktop, Cowork, Claude Code), Cursor, ChatGPT & Grok Build: 80 free read-only ad tools & 27 paid media skills across 30+ ad platforms over OAuth",
 "forkCount": 0,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "Synter-Media-AI/plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/a7f2b0ec3adb71e2a861bebdb3d460d5a516a0cfa03d3ed5ad2970cfcf15a946/Synter-Media-AI/plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/b714bac6e0ddf4c2c284c4602c5c817f5974a29f06efa77962b65af7cc9ec424/Synter-Media-AI/plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/249180902?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-22T16:29:44Z",
+"pushedAt": "2026-12-23T20:38:55Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -91790,6 +91800,16 @@
 {
 "topic": {
 "name": "meta-ads"
+}
+},
+{
+"topic": {
+"name": "ad-audit"
+}
+},
+{
+"topic": {
+"name": "claude-desktop"
 }
 }
 ]
@@ -92284,7 +92304,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T04:40:43Z",
+"pushedAt": "2026-12-23T13:41:41Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -92305,7 +92325,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T02:27:16Z",
+"pushedAt": "2026-12-23T23:59:50Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -92687,7 +92707,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "techygarg/lattice",
-"openGraphImageUrl": "https://opengraph.githubassets.com/6841fea8202fe88ed2d7efa5621b07452de2567afc980dccbb00b1adec46fea8/techygarg/lattice",
+"openGraphImageUrl": "https://opengraph.githubassets.com/29e8861762abda2f4f5e99d4bb505a2c0d06e58261037492eca5b0efcaaa71b5/techygarg/lattice",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/4545943?s=160&v=4"
 },
@@ -92739,7 +92759,7 @@
 }
 ]
 },
-"stargazerCount": 223
+"stargazerCount": 224
 },
 "tekreign/kampalo-cursor-plugin": {
 "description": null,
@@ -92756,7 +92776,7 @@
 "primaryLanguage": {
 "name": "PowerShell"
 },
-"pushedAt": "2026-12-23T07:59:44Z",
+"pushedAt": "2026-12-24T12:22:30Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -93682,7 +93702,7 @@
 },
 "thedotmack/claude-mem": {
 "description": "Persistent Context Across Sessions for Every Agent \u2013  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-"forkCount": 10924,
+"forkCount": 10944,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -93695,7 +93715,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T11:51:19Z",
+"pushedAt": "2026-12-24T12:25:16Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -93740,7 +93760,7 @@
 }
 ]
 },
-"stargazerCount": 123918
+"stargazerCount": 124007
 },
 "thedoublejay/please-optimize-my-claude": {
 "description": "Optimize your CLAUDE.md hierarchy \u2014 deduplicate content, detect misplacement, compress bloat, and visualize token usage across global/project/repo levels.",
@@ -94072,13 +94092,13 @@
 },
 "theqtcompanyrnd/agent-skills": {
 "description": "Official Qt AI engineering skills for Claude Code, Codex, Copilot, Gemini,and other AI coding tools",
-"forkCount": 62,
+"forkCount": 61,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "NOASSERTION"
 },
 "nameWithOwner": "TheQtCompanyRnD/agent-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/c1dd28d63ddbf9454a8cb5d5cd8d514b9ae6ac73d05f8bce21773e473d6d6ddd/TheQtCompanyRnD/agent-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/546f17c961dd2f019f551c66912ee3089648c54e50beb0afc1473dacaf361255/TheQtCompanyRnD/agent-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/144343050?s=160&v=4"
 },
@@ -94120,7 +94140,7 @@
 }
 ]
 },
-"stargazerCount": 608
+"stargazerCount": 610
 },
 "therealdecile/decile-plugin": {
 "description": "Claude Code plugin for Decile: MCP server + customer intelligence skills",
@@ -94923,14 +94943,14 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "tinyfish-io/tinyfish-web-agent-integrations",
-"openGraphImageUrl": "https://opengraph.githubassets.com/397a03d656059ccfe7c6f6801f04e60022219d0e84825b762a4d85b2df855acc/tinyfish-io/tinyfish-web-agent-integrations",
+"openGraphImageUrl": "https://opengraph.githubassets.com/ee1f3b5c5fae05857a1177b4bb1c42629f9aba86a7184a06325444d57ebf241a/tinyfish-io/tinyfish-web-agent-integrations",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/119996419?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T07:48:42Z",
+"pushedAt": "2026-12-23T21:54:31Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -95117,7 +95137,7 @@
 },
 "tlgrcli/tlgr": {
 "description": "CLI for Telegram \u2014 agent-friendly, daemon-based, with webhook event push.",
-"forkCount": 4,
+"forkCount": 5,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -95664,7 +95684,7 @@
 },
 "topoteretes/cognee-integrations": {
 "description": null,
-"forkCount": 138,
+"forkCount": 139,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -95677,7 +95697,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T23:30:33Z",
+"pushedAt": "2026-12-24T12:24:10Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -95867,19 +95887,19 @@
 "stargazerCount": 0
 },
 "tough-tongue/toughtongue-skills": {
-"description": "Agent skills and MCP server for Tough Tongue AI. Create voice-agent scenarios, refine them from real transcripts, and analyze session performance from Claude Code, Codex, or Cursor.",
+"description": "Agent skills and MCP server for Tough Tongue AI: voice agents that take your phone calls and meetings, and roleplays that train you for tough ones. For Claude Code, Codex, Cursor and Gemini CLI.",
 "forkCount": 0,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "tough-tongue/toughtongue-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/1c41752404088453702977357884d4342c1e6a3ca149818fb39fa34d87716d2b/tough-tongue/toughtongue-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/8069133f2d5226448f7e4f406b6a46fbf33c57b902ce1f8fbf8b1d7b271d703c/tough-tongue/toughtongue-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/206694264?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-18T06:39:47Z",
+"pushedAt": "2026-12-23T22:15:11Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -95910,6 +95930,16 @@
 {
 "topic": {
 "name": "sales-training"
+}
+},
+{
+"topic": {
+"name": "claude-code-plugin"
+}
+},
+{
+"topic": {
+"name": "mcp-server"
 }
 }
 ]
@@ -96049,7 +96079,7 @@
 },
 "tradeos-ai/tradeos-mcp": {
 "description": "TradeOS MCP lets you connect TradeOS trading intelligence to MCP-compatible AI tools, so your assistant can analyze markets, search tickers, compare spreads, use macro context, and manage custom trading agents directly from natural-language prompts.",
-"forkCount": 13,
+"forkCount": 14,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -96218,7 +96248,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-17T14:30:53Z",
+"pushedAt": "2026-12-24T09:04:10Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -96412,7 +96442,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "truenorth-lj/adaptive-agent-skill",
-"openGraphImageUrl": "https://opengraph.githubassets.com/db0c2e59dded923104e4186a8a90ca5a2999b6cfbd5392be26069a1ab74a7049/truenorth-lj/adaptive-agent-skill",
+"openGraphImageUrl": "https://opengraph.githubassets.com/3fb4e540b359ac93eab81fc2ec3e60343d31632debaf8ac37d51db8fe6323501/truenorth-lj/adaptive-agent-skill",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/47474232?s=160&v=4"
 },
@@ -96421,7 +96451,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 12
+"stargazerCount": 13
 },
 "truong170201/work-unit-roadmap": {
 "description": null,
@@ -97075,7 +97105,7 @@
 }
 ]
 },
-"stargazerCount": 43
+"stargazerCount": 44
 },
 "tzafrir/whats-agent-doing": {
 "description": "What's Agent Doing: a Claude Code plugin with a little box above the prompt that always says what Claude is doing right now",
@@ -98047,7 +98077,7 @@
 "spdxId": "NOASSERTION"
 },
 "nameWithOwner": "Unity-Technologies/unity-agent-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/0eff6297828924f32e839e965eed435c659aa0cfa58f3623912b7b627f7037c0/Unity-Technologies/unity-agent-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/9ff695da0b93397b09befd3971c00f00325fec193bbf06d5aa3be2893a3aff77/Unity-Technologies/unity-agent-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/426196?s=160&v=4"
 },
@@ -98074,7 +98104,7 @@
 }
 ]
 },
-"stargazerCount": 761
+"stargazerCount": 763
 },
 "unleash/unleash-claude-skills": {
 "description": "Unleash Claude Plugin with multiple skills for enterprise feature management",
@@ -98276,7 +98306,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-23T12:18:46Z",
+"pushedAt": "2026-12-24T11:42:15Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -98325,20 +98355,20 @@
 },
 "upstash/context7": {
 "description": "Context7 Platform -- Up-to-date docs for AI agents",
-"forkCount": 3426,
+"forkCount": 3425,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "upstash/context7",
-"openGraphImageUrl": "https://opengraph.githubassets.com/6dfeacae59c07a3dfee66dbcac454d91522a0f27db0a2769dd7e85c58a4cbd4a/upstash/context7",
+"openGraphImageUrl": "https://opengraph.githubassets.com/acefcf14e30c3ca887a046ec1b751d80a617d26cf97a462285bdbe0bf5621c97/upstash/context7",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/74989412?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T12:07:22Z",
+"pushedAt": "2026-12-24T11:56:03Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -98363,7 +98393,7 @@
 }
 ]
 },
-"stargazerCount": 66856
+"stargazerCount": 66902
 },
 "upstash/skills": {
 "description": "Upstash Redis, QStash & Vector skills for AI coding agents",
@@ -98380,7 +98410,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-18T09:34:04Z",
+"pushedAt": "2026-12-24T11:36:04Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -98631,7 +98661,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-17T00:43:22Z",
+"pushedAt": "2026-12-24T00:43:40Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -98652,7 +98682,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T12:07:26Z",
+"pushedAt": "2026-12-23T13:04:22Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -99040,7 +99070,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T09:54:21Z",
+"pushedAt": "2026-12-24T10:15:26Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -99588,7 +99618,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-15T06:20:38Z",
+"pushedAt": "2026-12-23T21:15:02Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -99742,24 +99772,24 @@
 },
 "vercel/vercel-plugin": {
 "description": "Comprehensive Vercel ecosystem plugin \u2014 relational knowledge graph, skills for every major product, specialized agents, and Vercel conventions. Turns any AI agent into a Vercel expert.",
-"forkCount": 96,
+"forkCount": 97,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "NOASSERTION"
 },
 "nameWithOwner": "vercel/vercel-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/b83122f5324797e625f9910f55bd29274696db54f7db74aa19eaf2d5c75fd503/vercel/vercel-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/9785a78850e8d4d6a963b17b13d3a5660aaf55bcb313e2a11663828b9f13514d/vercel/vercel-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/14985020?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-22T12:05:44Z",
+"pushedAt": "2026-12-24T10:25:37Z",
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 376
+"stargazerCount": 377
 },
 "versedbcom/versedb-agent-plugin": {
 "description": "Connect Claude to VerseDB, the comic book database. Look up series, issues and key issues, check market prices, build reading orders, and manage your collection, pull list and reviews. Includes skills, agents and the VerseDB MCP. Needs VerseDB Pro.",
@@ -100078,7 +100108,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-20T00:29:14Z",
+"pushedAt": "2026-12-23T22:48:37Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -100302,7 +100332,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-23T09:22:14Z",
+"pushedAt": "2026-12-24T09:21:43Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -100351,7 +100381,7 @@
 },
 "vincentwei1021/video-shotcraft": {
 "description": "AI video skill for Claude Code & Codex \u2014 cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
-"forkCount": 2595,
+"forkCount": 2616,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
@@ -100364,7 +100394,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T07:36:15Z",
+"pushedAt": "2026-12-24T12:28:20Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -100409,7 +100439,7 @@
 }
 ]
 },
-"stargazerCount": 28565
+"stargazerCount": 28764
 },
 "vindu939/gh-file-attach-plugin": {
 "description": "A Claude Code plugin that lets Claude upload files to GitHub and get shareable URLs. Replicates GitHub's \"Attach files\" feature, powered by the official Releases API.",
@@ -100577,7 +100607,7 @@
 "primaryLanguage": {
 "name": "Shell"
 },
-"pushedAt": "2026-12-22T18:42:35Z",
+"pushedAt": "2026-12-24T05:03:29Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -100706,14 +100736,14 @@
 "stargazerCount": 4
 },
 "vivid-money/vivid-mcp": {
-"description": "Connect Claude, ChatGPT, Codex or VS Code to your Vivid Business account. Sign in with OAuth, then ask about accounts, cards and transactions. Read-only.",
+"description": "Connect Claude, ChatGPT, Codex or VS Code to your Vivid Business account. Read accounts, cards and transactions, and prepare payment drafts your team sends.",
 "forkCount": 3,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "vivid-money/vivid-mcp",
-"openGraphImageUrl": "https://opengraph.githubassets.com/2749a3942bc47d7f6cc8e2a5c66393a8a6b437177021dabe432a8344626774e1/vivid-money/vivid-mcp",
+"openGraphImageUrl": "https://opengraph.githubassets.com/970997c1e69f578a60054c43897bbcf898b5c50eca01dcd325ce1f87643ded39/vivid-money/vivid-mcp",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/71785321?s=160&v=4"
 },
@@ -101159,61 +101189,61 @@
 "stargazerCount": 0
 },
 "vortx-ai/emem": {
-"description": "Reality corrects intelligence. ",
-"forkCount": 13,
+"description": "Signed memory of the physical world for AI agents. Ask about any place and get a dated,   sourced answer that anyone can check. MCP server, REST API, Python and TypeScript.   Reality corrects intelligence.",
+"forkCount": 14,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "Apache-2.0"
 },
 "nameWithOwner": "Vortx-AI/emem",
-"openGraphImageUrl": "https://opengraph.githubassets.com/7793efe9116a9d1f09db5404c53e79cf319538672d24e7d10881d5cd75b1de16/Vortx-AI/emem",
+"openGraphImageUrl": "https://opengraph.githubassets.com/042fcc7581d7bdde736248f572d4a9540bd0ed646921422f0d0313dc90b88d03/Vortx-AI/emem",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/193399717?s=160&v=4"
 },
 "primaryLanguage": {
 "name": "Rust"
 },
-"pushedAt": "2026-12-22T01:28:07Z",
+"pushedAt": "2026-12-24T01:19:47Z",
 "repositoryTopics": {
 "nodes": [
 {
 "topic": {
-"name": "agent-interoperability"
+"name": "lean4"
 }
 },
 {
 "topic": {
-"name": "ai-agents"
+"name": "ai-agent"
 }
 },
 {
 "topic": {
-"name": "content-addressed"
+"name": "chatgpt-plugins"
 }
 },
 {
 "topic": {
-"name": "provenance"
+"name": "claude"
 }
 },
 {
 "topic": {
-"name": "transparency-log"
+"name": "claude-code"
 }
 },
 {
 "topic": {
-"name": "cryptography"
+"name": "claude-plugin"
 }
 },
 {
 "topic": {
-"name": "mcp-server"
+"name": "codex"
 }
 },
 {
 "topic": {
-"name": "verifiable-memory"
+"name": "codex-plugin"
 }
 }
 ]
@@ -102116,7 +102146,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/30505161?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-23T11:32:58Z",
+"pushedAt": "2026-12-24T04:01:11Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -102389,7 +102419,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-22T03:26:01Z",
+"pushedAt": "2026-12-23T23:19:12Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -102614,7 +102644,7 @@
 },
 "wisermethod/wiser": {
 "description": "Wiser: a harness-agnostic knowledge-work plugin.",
-"forkCount": 0,
+"forkCount": 1,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "NOASSERTION"
@@ -102782,7 +102812,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T11:54:52Z",
+"pushedAt": "2026-12-24T11:52:25Z",
 "repositoryTopics": {
 "nodes": []
 },
@@ -103667,13 +103697,13 @@
 },
 "wonderwhy-er/desktopcommandermcp": {
 "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
-"forkCount": 1296,
+"forkCount": 1280,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "wonderwhy-er/DesktopCommanderMCP",
-"openGraphImageUrl": "https://opengraph.githubassets.com/5de97620a46821cbff856473434b62d6b1055d716e1c567e3874aba52ca2782a/wonderwhy-er/DesktopCommanderMCP",
+"openGraphImageUrl": "https://opengraph.githubassets.com/5400a0fb2e109b9d512091aba47eab6074697e3a050a8aa55f0b21c07ce3f655/wonderwhy-er/DesktopCommanderMCP",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/1150639?s=160&u=a63bab27280afb38b44ceea84590bb8ad9321c92&v=4"
 },
@@ -103725,7 +103755,7 @@
 }
 ]
 },
-"stargazerCount": 10681
+"stargazerCount": 10686
 },
 "woobox/hatchable-mcp": {
 "description": "Hosted full-stack app platform. Creates a Postgres database, deploys API functions, and serves static sites from any MCP client. OAuth 2.1 + PKCE with DCR; bearer fallback. Free tier.",
@@ -104266,7 +104296,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-23T12:06:12Z",
+"pushedAt": "2026-12-24T10:53:17Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -104559,7 +104589,7 @@
 "primaryLanguage": {
 "name": "Rust"
 },
-"pushedAt": "2026-12-23T01:07:38Z",
+"pushedAt": "2026-12-24T05:29:18Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -104608,20 +104638,20 @@
 },
 "wshobson/agents": {
 "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-"forkCount": 4656,
+"forkCount": 4657,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
 },
 "nameWithOwner": "wshobson/agents",
-"openGraphImageUrl": "https://opengraph.githubassets.com/3ebfcf854071ff34f0a710604d23a3c242b4c280165048c6444ae49c7de9e3ee/wshobson/agents",
+"openGraphImageUrl": "https://opengraph.githubassets.com/87400a1b022ce0e9e17aee9d76b059fc14c83ff63792ba02fd839dfafb4b5536/wshobson/agents",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/553618?s=160&u=260f177b1d8737e10e1e7a07a188852479771ede&v=4"
 },
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-22T22:28:21Z",
+"pushedAt": "2026-12-24T02:51:31Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -104666,7 +104696,7 @@
 }
 ]
 },
-"stargazerCount": 44053
+"stargazerCount": 44082
 },
 "wunderlandmedia/launchworthy": {
 "description": "A Claude Code skill that plays bouncer at the door of production: audits AI-built apps (Lovable, Bolt, v0, Cursor) across 5 domains and hands you a scored  punch list with copy-paste fixes. MIT.",
@@ -105059,7 +105089,7 @@
 },
 "xsolla/xsolla-ai-kit": {
 "description": "Xsolla agent skills for AI coding tools \u2014 Claude Code, Copilot, Codex CLI, Windsurf and more",
-"forkCount": 9,
+"forkCount": 10,
 "isArchived": false,
 "licenseInfo": {
 "spdxId": "MIT"
@@ -105072,7 +105102,7 @@
 "primaryLanguage": {
 "name": "Python"
 },
-"pushedAt": "2026-12-21T14:49:11Z",
+"pushedAt": "2026-12-24T08:08:46Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -105830,7 +105860,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "youdotcom-oss/agent-skills",
-"openGraphImageUrl": "https://opengraph.githubassets.com/460fc76084dee6a2b7da2f0139b857714eca4c314c98170a9fbe35a6f01d308b/youdotcom-oss/agent-skills",
+"openGraphImageUrl": "https://opengraph.githubassets.com/d3ebe6f5efb2001d446079e550089090eea8b26c648ce5d38bec00463ed90b81/youdotcom-oss/agent-skills",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/229386092?s=160&v=4"
 },
@@ -105882,7 +105912,7 @@
 }
 ]
 },
-"stargazerCount": 113
+"stargazerCount": 115
 },
 "yourbeckett/beckett-for-claude": {
 "description": "Connect Claude to your beckett account",
@@ -106101,7 +106131,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "yukurash/16minds-plugin",
-"openGraphImageUrl": "https://opengraph.githubassets.com/bfeafcacb13485d4792b0dd0e3e7a15d3be6ecd3e870b7d535f00e4947f07c54/yukurash/16minds-plugin",
+"openGraphImageUrl": "https://opengraph.githubassets.com/bf7f8aa0844e44c8ee8d1338dfe8a040f9f73507a744afc39db5fba9cb955825/yukurash/16minds-plugin",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/152368380?s=160&u=df90db0be68303d8ecc250f054997cd2f180f57f&v=4"
 },
@@ -106112,7 +106142,7 @@
 "repositoryTopics": {
 "nodes": []
 },
-"stargazerCount": 9
+"stargazerCount": 10
 },
 "yuvalsarel1/claude-plugins": {
 "description": "Claude Code plugins by Yuval Sarel",
@@ -106258,7 +106288,7 @@
 "spdxId": "MIT"
 },
 "nameWithOwner": "zapier/mcp",
-"openGraphImageUrl": "https://opengraph.githubassets.com/3f2b7c7553729859363addb81f4c9d72a85a8abd51dc5a2981835efdc62a94dd/zapier/mcp",
+"openGraphImageUrl": "https://opengraph.githubassets.com/63efbeec1c493a8c2870ee01ffe81ab1ba73a9dd547e8eb5178da4e734af9279/zapier/mcp",
 "owner": {
 "avatarUrl": "https://avatars.githubusercontent.com/u/1261889?s=160&v=4"
 },
@@ -106308,7 +106338,7 @@
 }
 ]
 },
-"stargazerCount": 476
+"stargazerCount": 477
 },
 "zaqueulopesdasilvaaraujo/farol": {
 "description": null,
@@ -106647,7 +106677,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/222594113?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-14T05:56:36Z",
+"pushedAt": "2026-12-24T12:08:32Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -106809,7 +106839,7 @@
 "avatarUrl": "https://avatars.githubusercontent.com/u/323085158?s=160&v=4"
 },
 "primaryLanguage": null,
-"pushedAt": "2026-12-22T13:05:03Z",
+"pushedAt": "2026-12-24T06:36:03Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -106957,7 +106987,7 @@
 "primaryLanguage": {
 "name": "JavaScript"
 },
-"pushedAt": "2026-12-23T08:09:31Z",
+"pushedAt": "2026-12-24T08:24:13Z",
 "repositoryTopics": {
 "nodes": [
 {
@@ -107173,7 +107203,7 @@
 "primaryLanguage": {
 "name": "TypeScript"
 },
-"pushedAt": "2026-12-23T08:35:03Z",
+"pushedAt": "2026-12-24T12:27:51Z",
 "repositoryTopics": {
 "nodes": [
 {
